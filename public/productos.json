@@ -91,8 +91,8 @@
     "GBarcode": "7798322400686",
     "GNameX": "A. ENCENDEDORES CANDELA 25U",
     "GNameC": "",
-    "GSalePrice": 6500.0,
-    "GUpdateTime": "2026-05-21T08:19:29",
+    "GSalePrice": 7200.0,
+    "GUpdateTime": "2026-11-29T12:41:49",
     "Foto": ""
   },
   {
@@ -6529,10 +6529,10 @@
   },
   {
     "GBarcode": "951117",
-    "GNameX": "DRINKS UNPALITO 6X5UN",
+    "GNameX": "DRINKS UNPALITO 12X5UN",
     "GNameC": "",
-    "GSalePrice": 25500.0,
-    "GUpdateTime": "2026-11-28T10:13:42",
+    "GSalePrice": 51000.0,
+    "GUpdateTime": "2026-11-28T15:50:13",
     "Foto": ""
   },
   {
@@ -7021,6 +7021,14 @@
     "GNameC": "",
     "GSalePrice": 5500.0,
     "GUpdateTime": "2026-07-29T13:17:30",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "6986070813037",
+    "GNameX": "ENCENDEDR NEOCLICK 50UN",
+    "GNameC": "",
+    "GSalePrice": 11000.0,
+    "GUpdateTime": "2026-11-29T12:42:01",
     "Foto": ""
   },
   {
