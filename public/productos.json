@@ -5048,6 +5048,14 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7791843013441",
+    "GNameX": "CHACABUCO CHENIN DULCE 750ML",
+    "GNameC": "",
+    "GSalePrice": 6200.0,
+    "GUpdateTime": "2026-12-05T12:24:57",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7790975000152",
     "GNameX": "CHAMPAGNA BARON B EX.B.750ML.",
     "GNameC": "",
@@ -5877,6 +5885,22 @@
     "GNameC": "",
     "GSalePrice": 8000.0,
     "GUpdateTime": "2026-10-24T09:59:53",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7791843020746",
+    "GNameX": "CONEJO VERDE 750ML",
+    "GNameC": "",
+    "GSalePrice": 4500.0,
+    "GUpdateTime": "2026-12-05T12:17:52",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7791843020760",
+    "GNameX": "CONEJO VERDE CHENIN DULCE 750ML",
+    "GNameC": "",
+    "GSalePrice": 7500.0,
+    "GUpdateTime": "2026-12-05T12:13:40",
     "Foto": ""
   },
   {
@@ -15120,11 +15144,19 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7791843008935",
+    "GNameX": "NAMPE CABERNET SUAVIGNON 750ML",
+    "GNameC": "",
+    "GSalePrice": 3000.0,
+    "GUpdateTime": "2026-12-05T12:01:18",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7791843008911",
     "GNameX": "NAMPE MALBEC 750ML",
     "GNameC": "",
-    "GSalePrice": 2500.0,
-    "GUpdateTime": "2026-05-30T13:15:43",
+    "GSalePrice": 3000.0,
+    "GUpdateTime": "2026-12-05T12:01:01",
     "Foto": ""
   },
   {
@@ -17736,19 +17768,19 @@
     "Foto": ""
   },
   {
-    "GBarcode": "7791293045566",
-    "GNameX": "REXONA AER.WOMEN NUTRITIVE 150ML",
-    "GNameC": "",
-    "GSalePrice": 3500.0,
-    "GUpdateTime": "2026-01-17T13:24:14",
-    "Foto": ""
-  },
-  {
     "GBarcode": "7791293041735",
     "GNameX": "REXONA AER.WOMEN NUTRITIVE 150ML",
     "GNameC": "",
     "GSalePrice": 3500.0,
     "GUpdateTime": "2026-01-17T13:24:06",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7791293045566",
+    "GNameX": "REXONA AER.WOMEN NUTRITIVE 150ML",
+    "GNameC": "",
+    "GSalePrice": 3500.0,
+    "GUpdateTime": "2026-01-17T13:24:14",
     "Foto": ""
   },
   {
@@ -20883,8 +20915,8 @@
     "GBarcode": "7791843008294",
     "GNameX": "V.VINAS BALBO TTO 1.125L",
     "GNameC": "",
-    "GSalePrice": 2700.0,
-    "GUpdateTime": "2026-08-31T18:54:03",
+    "GSalePrice": 2400.0,
+    "GUpdateTime": "2026-12-05T12:02:42",
     "Foto": ""
   },
   {
@@ -21176,6 +21208,14 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7791843023587",
+    "GNameX": "VINO CHACABUCO CHENIN DULCE 6X750ML",
+    "GNameC": "",
+    "GSalePrice": 31600.0,
+    "GUpdateTime": "2026-12-05T11:50:55",
+    "Foto": ""
+  },
+  {
     "GBarcode": "9313071",
     "GNameX": "VINO CLUB DE PLAYA BLANCO DULCE 6X750ML",
     "GNameC": "VINO",
@@ -21213,6 +21253,22 @@
     "GNameC": "",
     "GSalePrice": 6000.0,
     "GUpdateTime": "2026-09-16T08:49:06",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7791843020791",
+    "GNameX": "VINO CONEJO VERDE CHENIN DULCE 6X750ML",
+    "GNameC": "",
+    "GSalePrice": 40500.0,
+    "GUpdateTime": "2026-12-05T12:14:13",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7791843020814",
+    "GNameX": "VINO CONEJO VERDE MALBEC 6X750ML",
+    "GNameC": "",
+    "GSalePrice": 24500.0,
+    "GUpdateTime": "2026-12-05T12:19:17",
     "Foto": ""
   },
   {
@@ -21721,10 +21777,10 @@
   },
   {
     "GBarcode": "9313081",
-    "GNameX": "VINO NAMPE MALBEC 750MLX6",
+    "GNameX": "VINO NAMPE MALBEC 6X750ML",
     "GNameC": "VINO",
-    "GSalePrice": 13800.0,
-    "GUpdateTime": "2026-07-25T16:00:50",
+    "GSalePrice": 16500.0,
+    "GUpdateTime": "2026-12-05T12:00:06",
     "Foto": ""
   },
   {
