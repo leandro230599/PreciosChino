@@ -4155,16 +4155,16 @@
     "GBarcode": "9312051",
     "GNameX": "CERVEZA DEL PICO IPA 6X1L",
     "GNameC": "",
-    "GSalePrice": 8500.0,
-    "GUpdateTime": "2026-10-21T11:46:49",
+    "GSalePrice": 9500.0,
+    "GUpdateTime": "2026-12-06T10:29:15",
     "Foto": ""
   },
   {
     "GBarcode": "9312052",
     "GNameX": "CERVEZA DEL PICO ROJA 6X1L",
     "GNameC": "",
-    "GSalePrice": 8000.0,
-    "GUpdateTime": "2026-08-08T09:29:08",
+    "GSalePrice": 9500.0,
+    "GUpdateTime": "2026-12-06T10:29:45",
     "Foto": ""
   },
   {
@@ -6949,6 +6949,14 @@
     "GNameC": "",
     "GSalePrice": 3900.0,
     "GUpdateTime": "2026-03-27T20:35:21",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7798048721546",
+    "GNameX": "ELIO DUETO DE ARVEJAS Y CHOCLO LATA 300G",
+    "GNameC": "",
+    "GSalePrice": 850.0,
+    "GUpdateTime": "2026-12-06T12:19:18",
     "Foto": ""
   },
   {
