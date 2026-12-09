@@ -8835,16 +8835,16 @@
     "GBarcode": "9311012",
     "GNameX": "GASEOSA COCA COLA ORIG. 6X2.25L",
     "GNameC": "GASEOSA",
-    "GSalePrice": 23200.0,
-    "GUpdateTime": "2026-10-31T08:08:24",
+    "GSalePrice": 23800.0,
+    "GUpdateTime": "2026-12-08T09:24:37",
     "Foto": ""
   },
   {
     "GBarcode": "9311010",
     "GNameX": "GASEOSA COCA COLA ORIG.8X1.5L",
     "GNameC": "GASEOSA",
-    "GSalePrice": 24800.0,
-    "GUpdateTime": "2026-09-07T07:59:49",
+    "GSalePrice": 25600.0,
+    "GUpdateTime": "2026-12-08T09:26:05",
     "Foto": ""
   },
   {
@@ -8883,8 +8883,8 @@
     "GBarcode": "9311016",
     "GNameX": "GASEOSA COCA ORIG. LATA 6X354ML",
     "GNameC": "GASEOSA",
-    "GSalePrice": 8000.0,
-    "GUpdateTime": "2026-11-25T11:39:50",
+    "GSalePrice": 8200.0,
+    "GUpdateTime": "2026-12-08T09:20:51",
     "Foto": ""
   },
   {
@@ -8892,7 +8892,7 @@
     "GNameX": "GASEOSA COCA ZERO 6X2.25L",
     "GNameC": "GASEOSA",
     "GSalePrice": 23800.0,
-    "GUpdateTime": "2026-09-07T08:04:30",
+    "GUpdateTime": "2026-12-08T09:20:31",
     "Foto": ""
   },
   {
@@ -9100,7 +9100,7 @@
     "GNameX": "GASEOSA SPRITE 6X2.25L",
     "GNameC": "GASEOSA",
     "GSalePrice": 23800.0,
-    "GUpdateTime": "2026-09-07T08:06:39",
+    "GUpdateTime": "2026-12-08T09:25:06",
     "Foto": ""
   },
   {
