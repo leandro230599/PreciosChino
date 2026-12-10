@@ -435,8 +435,8 @@
     "GBarcode": "9311036",
     "GNameX": "AGUA SABORIZADA AQUARIUS 6X1.5L",
     "GNameC": "SABORIZADO",
-    "GSalePrice": 14500.0,
-    "GUpdateTime": "2026-11-25T11:44:46",
+    "GSalePrice": 14900.0,
+    "GUpdateTime": "2026-12-08T17:22:26",
     "Foto": ""
   },
   {
@@ -451,8 +451,8 @@
     "GBarcode": "9311037",
     "GNameX": "AGUA SABORIZADO AQUARIUS 6X2.25L",
     "GNameC": "SABORIZADO",
-    "GSalePrice": 18000.0,
-    "GUpdateTime": "2026-11-25T11:45:05",
+    "GSalePrice": 18600.0,
+    "GUpdateTime": "2026-12-08T17:22:21",
     "Foto": ""
   },
   {
@@ -1640,6 +1640,22 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7790895640483",
+    "GNameX": "AQUARIUS SABOR 1.5L",
+    "GNameC": "",
+    "GSalePrice": 2700.0,
+    "GUpdateTime": "2026-12-08T17:41:58",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790895008504",
+    "GNameX": "AQUARIUS SABOR 2.25L",
+    "GNameC": "",
+    "GSalePrice": 3400.0,
+    "GUpdateTime": "2026-12-08T17:42:23",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7790580160807",
     "GNameX": "ARCOR ACEITE DE MAIZ 900ML",
     "GNameC": "",
@@ -1653,6 +1669,14 @@
     "GNameC": "",
     "GSalePrice": 1220.0,
     "GUpdateTime": "2026-01-19T10:20:18",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7170580344207",
+    "GNameX": "ARCOR BASTON VIENA 470G",
+    "GNameC": "",
+    "GSalePrice": 5000.0,
+    "GUpdateTime": "2026-12-08T18:41:02",
     "Foto": ""
   },
   {
@@ -1707,8 +1731,8 @@
     "GBarcode": "7790040143364",
     "GNameX": "ARCOR DIVERSION 398 GR",
     "GNameC": "",
-    "GSalePrice": 2600.0,
-    "GUpdateTime": "2026-11-25T10:06:24",
+    "GSalePrice": 2800.0,
+    "GUpdateTime": "2026-12-08T19:51:07",
     "Foto": ""
   },
   {
@@ -3131,56 +3155,56 @@
     "GBarcode": "7790580118846",
     "GNameX": "BUT.TOFFEES AGUILA 822G",
     "GNameC": "",
-    "GSalePrice": 9900.0,
-    "GUpdateTime": "2026-08-05T11:47:30",
+    "GSalePrice": 12200.0,
+    "GUpdateTime": "2026-12-08T18:29:05",
     "Foto": ""
   },
   {
     "GBarcode": "7790580118853",
     "GNameX": "BUT.TOFFEES BONOBON 822G",
     "GNameC": "",
-    "GSalePrice": 9900.0,
-    "GUpdateTime": "2026-08-05T11:47:13",
+    "GSalePrice": 12200.0,
+    "GUpdateTime": "2026-12-08T18:29:15",
     "Foto": ""
   },
   {
     "GBarcode": "7790580118587",
     "GNameX": "BUT.TOFFEES CAFE/COFFEE 822G",
     "GNameC": "",
-    "GSalePrice": 9900.0,
-    "GUpdateTime": "2026-08-05T11:47:02",
+    "GSalePrice": 12200.0,
+    "GUpdateTime": "2026-12-08T18:29:25",
     "Foto": ""
   },
   {
     "GBarcode": "7790580118785",
     "GNameX": "BUT.TOFFEES CHOCOLATE 822G",
     "GNameC": "",
-    "GSalePrice": 9900.0,
-    "GUpdateTime": "2026-08-05T11:47:39",
+    "GSalePrice": 12200.0,
+    "GUpdateTime": "2026-12-08T18:29:38",
     "Foto": ""
   },
   {
     "GBarcode": "7790580118839",
     "GNameX": "BUT.TOFFEES CHOCOLATE BLANCO 822G",
     "GNameC": "",
-    "GSalePrice": 9900.0,
-    "GUpdateTime": "2026-08-05T11:46:49",
+    "GSalePrice": 12200.0,
+    "GUpdateTime": "2026-12-08T18:29:49",
     "Foto": ""
   },
   {
     "GBarcode": "7790580118860",
     "GNameX": "BUT.TOFFEES CHOKKO MINT 822G",
     "GNameC": "",
-    "GSalePrice": 9900.0,
-    "GUpdateTime": "2026-08-05T11:46:38",
+    "GSalePrice": 12200.0,
+    "GUpdateTime": "2026-12-08T18:29:58",
     "Foto": ""
   },
   {
     "GBarcode": "7790580118877",
     "GNameX": "BUT.TOFFEES DDL 822G",
     "GNameC": "",
-    "GSalePrice": 9900.0,
-    "GUpdateTime": "2026-08-05T11:46:25",
+    "GSalePrice": 12200.0,
+    "GUpdateTime": "2026-12-08T18:30:11",
     "Foto": ""
   },
   {
@@ -3201,10 +3225,10 @@
   },
   {
     "GBarcode": "7790580154837",
-    "GNameX": "BUTTER TOFFEES PISTACHOS 648G",
+    "GNameX": "BUT.TOFFEES PISTACHOS 648G",
     "GNameC": "",
     "GSalePrice": 7000.0,
-    "GUpdateTime": "2026-08-19T18:21:09",
+    "GUpdateTime": "2026-12-08T18:22:19",
     "Foto": ""
   },
   {
@@ -3595,24 +3619,24 @@
     "GBarcode": "7790580110208",
     "GNameX": "CARAMELOS CREMINO SURTIDOS 940G",
     "GNameC": "",
-    "GSalePrice": 12700.0,
-    "GUpdateTime": "2026-08-05T11:37:08",
+    "GSalePrice": 14000.0,
+    "GUpdateTime": "2026-12-08T18:26:50",
     "Foto": ""
   },
   {
     "GBarcode": "7790580118358",
     "GNameX": "CARAMELOS FRESH CRISTAL ARCOR 405G",
     "GNameC": "",
-    "GSalePrice": 5500.0,
-    "GUpdateTime": "2026-11-18T09:48:08",
+    "GSalePrice": 6800.0,
+    "GUpdateTime": "2026-12-08T18:36:56",
     "Foto": ""
   },
   {
     "GBarcode": "7790580178208",
     "GNameX": "CARAMELOS MASTICABLE FRUTAS ARCOR 800G",
     "GNameC": "",
-    "GSalePrice": 7500.0,
-    "GUpdateTime": "2026-08-05T21:27:23",
+    "GSalePrice": 9100.0,
+    "GUpdateTime": "2026-12-08T18:42:31",
     "Foto": ""
   },
   {
@@ -3627,16 +3651,16 @@
     "GBarcode": "7790580118341",
     "GNameX": "CARAMELOS MENTA CRISTAL MINT 810G",
     "GNameC": "",
-    "GSalePrice": 11200.0,
-    "GUpdateTime": "2026-10-14T09:23:54",
+    "GSalePrice": 13600.0,
+    "GUpdateTime": "2026-12-08T18:31:45",
     "Foto": ""
   },
   {
     "GBarcode": "7790580118297",
     "GNameX": "CARAMELOS MIEL & MENTA 335G",
     "GNameC": "",
-    "GSalePrice": 4300.0,
-    "GUpdateTime": "2026-11-18T09:50:56",
+    "GSalePrice": 5500.0,
+    "GUpdateTime": "2026-12-08T18:36:13",
     "Foto": ""
   },
   {
@@ -3684,7 +3708,7 @@
     "GNameX": "CELOFAN LECHE MUNDIAL 30X25G",
     "GNameC": "",
     "GSalePrice": 35800.0,
-    "GUpdateTime": "2026-10-30T09:11:13",
+    "GUpdateTime": "2026-12-08T19:24:23",
     "Foto": ""
   },
   {
@@ -5379,16 +5403,16 @@
     "GBarcode": "9410002",
     "GNameX": "CHUPETIN FRUTILLA EXPLOSIVE 4X5UN",
     "GNameC": "",
-    "GSalePrice": 9600.0,
-    "GUpdateTime": "2026-06-20T13:18:49",
+    "GSalePrice": 12500.0,
+    "GUpdateTime": "2026-12-08T18:48:20",
     "Foto": ""
   },
   {
     "GBarcode": "9410001",
     "GNameX": "CHUPETIN SANDIA EXPLOSIVE 4X5UN",
     "GNameC": "",
-    "GSalePrice": 9600.0,
-    "GUpdateTime": "2026-06-20T13:16:57",
+    "GSalePrice": 12500.0,
+    "GUpdateTime": "2026-12-08T18:48:32",
     "Foto": ""
   },
   {
@@ -5411,24 +5435,24 @@
     "GBarcode": "7790580252809",
     "GNameX": "CHUPETINES MISTER POPS FRUTAL 50UN",
     "GNameC": "",
-    "GSalePrice": 6500.0,
-    "GUpdateTime": "2026-08-19T18:19:30",
+    "GSalePrice": 7500.0,
+    "GUpdateTime": "2026-12-08T18:46:11",
     "Foto": ""
   },
   {
     "GBarcode": "7790580118099",
     "GNameX": "CHUPETINES POPS EVOLUTION BLUEBERRY 432G",
     "GNameC": "",
-    "GSalePrice": 6250.0,
-    "GUpdateTime": "2026-10-30T09:15:00",
+    "GSalePrice": 6300.0,
+    "GUpdateTime": "2026-12-08T18:46:31",
     "Foto": ""
   },
   {
     "GBarcode": "7790580118037",
     "GNameX": "CHUPETINES POPS EVOLUTION CEREZA 432G",
     "GNameC": "",
-    "GSalePrice": 6250.0,
-    "GUpdateTime": "2026-10-30T09:13:27",
+    "GSalePrice": 6300.0,
+    "GUpdateTime": "2026-12-08T18:46:38",
     "Foto": ""
   },
   {
@@ -5547,16 +5571,16 @@
     "GBarcode": "7790895000430",
     "GNameX": "COCA COLA 1.5LT",
     "GNameC": "",
-    "GSalePrice": 3400.0,
-    "GUpdateTime": "2026-09-07T08:00:19",
+    "GSalePrice": 3550.0,
+    "GUpdateTime": "2026-12-08T17:40:18",
     "Foto": ""
   },
   {
     "GBarcode": "7790895000782",
     "GNameX": "COCA COLA 500ML",
     "GNameC": "",
-    "GSalePrice": 1660.0,
-    "GUpdateTime": "2026-02-02T09:16:24",
+    "GSalePrice": 1900.0,
+    "GUpdateTime": "2026-12-08T17:38:11",
     "Foto": ""
   },
   {
@@ -5579,32 +5603,8 @@
     "GBarcode": "7790895000232",
     "GNameX": "COCA COLA LATA 354ML",
     "GNameC": "",
-    "GSalePrice": 1660.0,
-    "GUpdateTime": "2026-02-02T09:16:15",
-    "Foto": ""
-  },
-  {
-    "GBarcode": "7790895001482",
-    "GNameX": "COCA COLA LIGHT 500ML",
-    "GNameC": "",
-    "GSalePrice": 1660.0,
-    "GUpdateTime": "2026-02-02T09:16:07",
-    "Foto": ""
-  },
-  {
-    "GBarcode": "7790895067587",
-    "GNameX": "COCA COLA S/AZUCAR LATA 354ML",
-    "GNameC": "",
-    "GSalePrice": 1660.0,
-    "GUpdateTime": "2026-02-02T09:16:00",
-    "Foto": ""
-  },
-  {
-    "GBarcode": "7790895067532",
-    "GNameX": "COCA COLA SIN AZUCAR 500ML",
-    "GNameC": "",
-    "GSalePrice": 1660.0,
-    "GUpdateTime": "2026-02-02T09:15:53",
+    "GSalePrice": 1800.0,
+    "GUpdateTime": "2026-12-08T17:37:43",
     "Foto": ""
   },
   {
@@ -5612,15 +5612,15 @@
     "GNameX": "COCA RETORNABLE 9X2L",
     "GNameC": "",
     "GSalePrice": 27000.0,
-    "GUpdateTime": "2026-10-21T13:11:23",
+    "GUpdateTime": "2026-12-08T17:16:48",
     "Foto": ""
   },
   {
     "GBarcode": "7790895001598",
     "GNameX": "COCA VIDRIO 1L",
     "GNameC": "",
-    "GSalePrice": 2200.0,
-    "GUpdateTime": "2026-11-27T15:05:37",
+    "GSalePrice": 2500.0,
+    "GUpdateTime": "2026-12-08T17:39:32",
     "Foto": ""
   },
   {
@@ -6485,6 +6485,14 @@
     "GNameC": "",
     "GSalePrice": 16800.0,
     "GUpdateTime": "2026-11-10T12:21:44",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7797648001676",
+    "GNameX": "DON LORENZO PAN DULCE SIN FRUTA 400G",
+    "GNameC": "",
+    "GSalePrice": 2250.0,
+    "GUpdateTime": "2026-12-09T12:36:39",
     "Foto": ""
   },
   {
@@ -7355,8 +7363,8 @@
     "GBarcode": "7790895001017",
     "GNameX": "FANTA NARANJA 2.25L",
     "GNameC": "",
-    "GSalePrice": 4500.0,
-    "GUpdateTime": "2026-09-07T08:08:09",
+    "GSalePrice": 4700.0,
+    "GUpdateTime": "2026-12-08T17:41:23",
     "Foto": ""
   },
   {
@@ -7712,6 +7720,14 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7317123",
+    "GNameX": "FIDEO  SAN AGUSTIN LARGO 20X500G",
+    "GNameC": "",
+    "GSalePrice": 13000.0,
+    "GUpdateTime": "2026-12-09T08:04:42",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7790070336545",
     "GNameX": "FIDEO DON VECENTE FETTUCCINI 500G",
     "GNameC": "",
@@ -7829,14 +7845,6 @@
     "GNameC": "",
     "GSalePrice": 1200.0,
     "GUpdateTime": "2026-08-08T11:57:52",
-    "Foto": ""
-  },
-  {
-    "GBarcode": "7317123",
-    "GNameX": "FIDEO SAN AGUSTIN 20X500G",
-    "GNameC": "",
-    "GSalePrice": 13000.0,
-    "GUpdateTime": "2026-11-21T11:12:28",
     "Foto": ""
   },
   {
@@ -8093,6 +8101,14 @@
     "GNameC": "",
     "GSalePrice": 560.0,
     "GUpdateTime": "2026-03-24T11:09:29",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790580140915",
+    "GNameX": "FLICS MENTA 12X17G",
+    "GNameC": "",
+    "GSalePrice": 6300.0,
+    "GUpdateTime": "2026-12-08T19:45:41",
     "Foto": ""
   },
   {
@@ -8395,16 +8411,8 @@
     "GBarcode": "7790580470906",
     "GNameX": "GAJOS FRUTALES ARCOR 485G",
     "GNameC": "",
-    "GSalePrice": 4300.0,
-    "GUpdateTime": "2026-11-18T09:50:48",
-    "Foto": ""
-  },
-  {
-    "GBarcode": "0188",
-    "GNameX": "GALL. SURTIDO BAGLEY 21X398G",
-    "GNameC": "",
-    "GSalePrice": 57000.0,
-    "GUpdateTime": "2026-10-24T12:16:21",
+    "GSalePrice": 5400.0,
+    "GUpdateTime": "2026-12-08T18:40:56",
     "Foto": ""
   },
   {
@@ -8795,16 +8803,16 @@
     "GBarcode": "9311013",
     "GNameX": "GASEOSA COCA /SPRITE 12X500ML",
     "GNameC": "GASEOSA",
-    "GSalePrice": 15000.0,
-    "GUpdateTime": "2026-11-20T12:28:14",
+    "GSalePrice": 15500.0,
+    "GUpdateTime": "2026-12-08T17:14:22",
     "Foto": ""
   },
   {
     "GBarcode": "7790895001413",
     "GNameX": "GASEOSA COCA COLA 1LT",
     "GNameC": "",
-    "GSalePrice": 2600.0,
-    "GUpdateTime": "2026-09-07T07:58:37",
+    "GSalePrice": 2700.0,
+    "GUpdateTime": "2026-12-08T17:39:09",
     "Foto": ""
   },
   {
@@ -8820,15 +8828,15 @@
     "GNameX": "GASEOSA COCA COLA 600MLX6U",
     "GNameC": "GASEOSA",
     "GSalePrice": 8500.0,
-    "GUpdateTime": "2026-10-21T12:36:54",
+    "GUpdateTime": "2026-12-08T17:12:49",
     "Foto": ""
   },
   {
     "GBarcode": "056",
     "GNameX": "GASEOSA COCA COLA 8X1L",
     "GNameC": "GASEOSA",
-    "GSalePrice": 19000.0,
-    "GUpdateTime": "2026-09-07T07:58:18",
+    "GSalePrice": 19500.0,
+    "GUpdateTime": "2026-12-08T17:29:47",
     "Foto": ""
   },
   {
@@ -8836,15 +8844,15 @@
     "GNameX": "GASEOSA COCA COLA ORIG. 6X2.25L",
     "GNameC": "GASEOSA",
     "GSalePrice": 23800.0,
-    "GUpdateTime": "2026-12-08T09:24:37",
+    "GUpdateTime": "2026-12-09T10:51:12",
     "Foto": ""
   },
   {
     "GBarcode": "9311010",
     "GNameX": "GASEOSA COCA COLA ORIG.8X1.5L",
     "GNameC": "GASEOSA",
-    "GSalePrice": 25600.0,
-    "GUpdateTime": "2026-12-08T09:26:05",
+    "GSalePrice": 24800.0,
+    "GUpdateTime": "2026-12-08T17:11:09",
     "Foto": ""
   },
   {
@@ -8859,8 +8867,8 @@
     "GBarcode": "057",
     "GNameX": "GASEOSA COCA COLA VIDRIO 12X1L",
     "GNameC": "",
-    "GSalePrice": 25000.0,
-    "GUpdateTime": "2026-10-21T13:10:01",
+    "GSalePrice": 26600.0,
+    "GUpdateTime": "2026-12-08T17:22:54",
     "Foto": ""
   },
   {
@@ -8875,8 +8883,8 @@
     "GBarcode": "9311015",
     "GNameX": "GASEOSA COCA ORIG. 6X3L",
     "GNameC": "GASEOSA",
-    "GSalePrice": 30000.0,
-    "GUpdateTime": "2026-09-10T09:41:17",
+    "GSalePrice": 31000.0,
+    "GUpdateTime": "2026-12-08T17:17:38",
     "Foto": ""
   },
   {
@@ -8884,7 +8892,7 @@
     "GNameX": "GASEOSA COCA ORIG. LATA 6X354ML",
     "GNameC": "GASEOSA",
     "GSalePrice": 8200.0,
-    "GUpdateTime": "2026-12-08T09:20:51",
+    "GUpdateTime": "2026-12-08T17:13:17",
     "Foto": ""
   },
   {
@@ -8892,31 +8900,31 @@
     "GNameX": "GASEOSA COCA ZERO 6X2.25L",
     "GNameC": "GASEOSA",
     "GSalePrice": 23800.0,
-    "GUpdateTime": "2026-12-08T09:20:31",
+    "GUpdateTime": "2026-12-08T17:09:43",
     "Foto": ""
   },
   {
     "GBarcode": "7790895000997",
     "GNameX": "GASEOSA COCA-COLA 2.25L",
     "GNameC": "",
-    "GSalePrice": 4500.0,
-    "GUpdateTime": "2026-09-07T08:05:02",
+    "GSalePrice": 4700.0,
+    "GUpdateTime": "2026-12-08T17:40:45",
     "Foto": ""
   },
   {
     "GBarcode": "7790895067570",
     "GNameX": "GASEOSA COCACOLA ZERO 2.25L",
     "GNameC": "",
-    "GSalePrice": 4500.0,
-    "GUpdateTime": "2026-09-07T08:05:10",
+    "GSalePrice": 4700.0,
+    "GUpdateTime": "2026-12-08T17:41:00",
     "Foto": ""
   },
   {
     "GBarcode": "9311018",
     "GNameX": "GASEOSA CRUSH SABORES 6X2.25L",
     "GNameC": "GASEOSA",
-    "GSalePrice": 8200.0,
-    "GUpdateTime": "2026-10-01T15:04:43",
+    "GSalePrice": 8800.0,
+    "GUpdateTime": "2026-12-08T17:19:06",
     "Foto": ""
   },
   {
@@ -8948,7 +8956,7 @@
     "GNameX": "GASEOSA FANTA 8X2.25L",
     "GNameC": "",
     "GSalePrice": 31800.0,
-    "GUpdateTime": "2026-09-07T08:08:27",
+    "GUpdateTime": "2026-12-09T10:50:39",
     "Foto": ""
   },
   {
@@ -9084,7 +9092,7 @@
     "GNameX": "GASEOSA SPRITE  8X2.25L",
     "GNameC": "GASEOSA",
     "GSalePrice": 31800.0,
-    "GUpdateTime": "2026-09-07T08:07:20",
+    "GUpdateTime": "2026-12-09T10:50:14",
     "Foto": ""
   },
   {
@@ -9659,32 +9667,48 @@
     "GBarcode": "7790580137489",
     "GNameX": "GOMITA MOGUL EXTREME VARIOS 10X50G",
     "GNameC": "",
-    "GSalePrice": 8200.0,
-    "GUpdateTime": "2026-11-18T09:32:49",
+    "GSalePrice": 10400.0,
+    "GUpdateTime": "2026-12-08T18:57:56",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790580130114",
+    "GNameX": "GOMITA MOGUL INDIVIDALES VARIOS 10X50G",
+    "GNameC": "",
+    "GSalePrice": 10400.0,
+    "GUpdateTime": "2026-12-08T18:58:11",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790580230104",
+    "GNameX": "GOMITA MOGUL VIBORITAS 12X30G",
+    "GNameC": "",
+    "GSalePrice": 10400.0,
+    "GUpdateTime": "2026-12-08T18:55:46",
     "Foto": ""
   },
   {
     "GBarcode": "7790580603809",
     "GNameX": "GOMITA ROLLO MOGUL 12X35G",
     "GNameC": "",
-    "GSalePrice": 6300.0,
-    "GUpdateTime": "2026-10-14T09:36:26",
+    "GSalePrice": 7200.0,
+    "GUpdateTime": "2026-12-08T18:51:04",
     "Foto": ""
   },
   {
     "GBarcode": "7790580155445",
     "GNameX": "GOMITA ROLLO MOGUL BERRIES 12UN",
     "GNameC": "",
-    "GSalePrice": 6300.0,
-    "GUpdateTime": "2026-10-14T09:36:32",
+    "GSalePrice": 7200.0,
+    "GUpdateTime": "2026-12-08T18:51:20",
     "Foto": ""
   },
   {
     "GBarcode": "7790580116460",
     "GNameX": "GOMITA ROLLO MOGUL EXTREME 12X35G",
     "GNameC": "",
-    "GSalePrice": 6300.0,
-    "GUpdateTime": "2026-10-14T09:36:38",
+    "GSalePrice": 7200.0,
+    "GUpdateTime": "2026-12-08T18:50:46",
     "Foto": ""
   },
   {
@@ -9699,48 +9723,48 @@
     "GBarcode": "7790580309602",
     "GNameX": "GOMITAS MOGUL ANILLOS 1KG",
     "GNameC": "",
-    "GSalePrice": 10900.0,
-    "GUpdateTime": "2026-10-14T09:25:35",
+    "GSalePrice": 13800.0,
+    "GUpdateTime": "2026-12-08T19:07:34",
     "Foto": ""
   },
   {
     "GBarcode": "7790580146771",
     "GNameX": "GOMITAS MOGUL BANANITAS 12X30G",
     "GNameC": "",
-    "GSalePrice": 6500.0,
-    "GUpdateTime": "2026-10-30T08:45:22",
+    "GSalePrice": 7400.0,
+    "GUpdateTime": "2026-12-08T18:55:12",
     "Foto": ""
   },
   {
     "GBarcode": "7790580149024",
     "GNameX": "GOMITAS MOGUL COLA 12X30G",
     "GNameC": "",
-    "GSalePrice": 6500.0,
-    "GUpdateTime": "2026-10-30T08:44:25",
+    "GSalePrice": 7400.0,
+    "GUpdateTime": "2026-12-08T18:54:54",
     "Foto": ""
   },
   {
     "GBarcode": "7790580311315",
     "GNameX": "GOMITAS MOGUL CONITOS 1KG",
     "GNameC": "",
-    "GSalePrice": 10600.0,
-    "GUpdateTime": "2026-08-05T22:55:59",
+    "GSalePrice": 13800.0,
+    "GUpdateTime": "2026-12-08T19:09:05",
     "Foto": ""
   },
   {
     "GBarcode": "7790580263102",
     "GNameX": "GOMITAS MOGUL DIENTES 500G",
     "GNameC": "",
-    "GSalePrice": 6900.0,
-    "GUpdateTime": "2026-08-05T22:55:01",
+    "GSalePrice": 8700.0,
+    "GUpdateTime": "2026-12-08T19:04:28",
     "Foto": ""
   },
   {
     "GBarcode": "7790580309206",
     "GNameX": "GOMITAS MOGUL EUCALIPTUS 1KG",
     "GNameC": "",
-    "GSalePrice": 10900.0,
-    "GUpdateTime": "2026-10-14T09:24:52",
+    "GSalePrice": 13800.0,
+    "GUpdateTime": "2026-12-08T19:07:54",
     "Foto": ""
   },
   {
@@ -9755,8 +9779,8 @@
     "GBarcode": "7790580155032",
     "GNameX": "GOMITAS MOGUL EXTREME GUSANITOS 500G",
     "GNameC": "",
-    "GSalePrice": 6800.0,
-    "GUpdateTime": "2026-10-20T08:39:22",
+    "GSalePrice": 8700.0,
+    "GUpdateTime": "2026-12-08T19:06:09",
     "Foto": ""
   },
   {
@@ -9771,16 +9795,16 @@
     "GBarcode": "7790580147792",
     "GNameX": "GOMITAS MOGUL EXTREME SANDIA 500G",
     "GNameC": "",
-    "GSalePrice": 6800.0,
-    "GUpdateTime": "2026-10-20T08:40:39",
+    "GSalePrice": 8700.0,
+    "GUpdateTime": "2026-12-08T19:05:51",
     "Foto": ""
   },
   {
     "GBarcode": "7790580107475",
     "GNameX": "GOMITAS MOGUL FRUTILLA Y CREMA 500G",
     "GNameC": "",
-    "GSalePrice": 6900.0,
-    "GUpdateTime": "2026-08-05T22:54:47",
+    "GSalePrice": 8700.0,
+    "GUpdateTime": "2026-12-08T19:04:09",
     "Foto": ""
   },
   {
@@ -9795,8 +9819,8 @@
     "GBarcode": "7790580308100",
     "GNameX": "GOMITAS MOGUL JELLY BUTTONS 1KG",
     "GNameC": "",
-    "GSalePrice": 10600.0,
-    "GUpdateTime": "2026-08-05T22:55:30",
+    "GSalePrice": 13800.0,
+    "GUpdateTime": "2026-12-08T19:08:46",
     "Foto": ""
   },
   {
@@ -9811,8 +9835,8 @@
     "GBarcode": "7790580123932",
     "GNameX": "GOMITAS MOGUL OSITOS 500G",
     "GNameC": "",
-    "GSalePrice": 5900.0,
-    "GUpdateTime": "2026-06-04T21:20:38",
+    "GSalePrice": 8700.0,
+    "GUpdateTime": "2026-12-08T19:05:14",
     "Foto": ""
   },
   {
@@ -14571,56 +14595,56 @@
     "GBarcode": "7790580101299",
     "GNameX": "MENTHO PLUS CEREZA 12X29.4G",
     "GNameC": "",
-    "GSalePrice": 6200.0,
-    "GUpdateTime": "2026-11-18T09:46:28",
+    "GSalePrice": 6800.0,
+    "GUpdateTime": "2026-12-08T18:16:18",
     "Foto": ""
   },
   {
     "GBarcode": "7790580101329",
     "GNameX": "MENTHO PLUS MENTA 12X29.4G",
     "GNameC": "",
-    "GSalePrice": 6200.0,
-    "GUpdateTime": "2026-11-18T09:47:14",
+    "GSalePrice": 6800.0,
+    "GUpdateTime": "2026-12-08T18:16:41",
     "Foto": ""
   },
   {
     "GBarcode": "7790580101282",
     "GNameX": "MENTHO PLUS MENTOL 12X26.6G",
     "GNameC": "",
-    "GSalePrice": 6200.0,
-    "GUpdateTime": "2026-11-18T09:42:03",
+    "GSalePrice": 6800.0,
+    "GUpdateTime": "2026-12-08T18:16:50",
     "Foto": ""
   },
   {
     "GBarcode": "7790580101312",
     "GNameX": "MENTHO PLUS MIEL 12X29.4G",
     "GNameC": "",
-    "GSalePrice": 6200.0,
-    "GUpdateTime": "2026-11-18T09:45:17",
+    "GSalePrice": 6800.0,
+    "GUpdateTime": "2026-12-08T18:17:01",
     "Foto": ""
   },
   {
     "GBarcode": "7790580116934",
     "GNameX": "MENTHO PLUS STRONG 12X29.4G",
     "GNameC": "",
-    "GSalePrice": 6200.0,
-    "GUpdateTime": "2026-11-18T09:45:39",
+    "GSalePrice": 6800.0,
+    "GUpdateTime": "2026-12-08T18:17:10",
     "Foto": ""
   },
   {
     "GBarcode": "7790580468002",
     "GNameX": "MENTHO PLUS ZERO CEREZA 12X26.6G",
     "GNameC": "",
-    "GSalePrice": 9300.0,
-    "GUpdateTime": "2026-11-18T09:35:24",
+    "GSalePrice": 10100.0,
+    "GUpdateTime": "2026-12-08T18:18:43",
     "Foto": ""
   },
   {
     "GBarcode": "7790580100575",
     "GNameX": "MENTHO PLUS ZERO STONG 12X26.6G",
     "GNameC": "",
-    "GSalePrice": 9300.0,
-    "GUpdateTime": "2026-11-18T09:36:25",
+    "GSalePrice": 10100.0,
+    "GUpdateTime": "2026-12-08T18:18:57",
     "Foto": ""
   },
   {
@@ -14875,8 +14899,8 @@
     "GBarcode": "7790580150174",
     "GNameX": "MOGUL ARANITAS RELLENAS 12X30G",
     "GNameC": "",
-    "GSalePrice": 6500.0,
-    "GUpdateTime": "2026-09-22T15:03:14",
+    "GSalePrice": 7400.0,
+    "GUpdateTime": "2026-12-08T18:54:41",
     "Foto": ""
   },
   {
@@ -14891,8 +14915,8 @@
     "GBarcode": "7790580154561",
     "GNameX": "MOGUL CEREBRITOS RELLENAS 12X30G",
     "GNameC": "",
-    "GSalePrice": 6500.0,
-    "GUpdateTime": "2026-09-22T15:03:01",
+    "GSalePrice": 7400.0,
+    "GUpdateTime": "2026-12-08T18:54:28",
     "Foto": ""
   },
   {
@@ -14917,6 +14941,14 @@
     "GNameC": "",
     "GSalePrice": 7800.0,
     "GUpdateTime": "2026-08-20T11:40:06",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790580151102",
+    "GNameX": "MOGUL EXTREME TWIST MAX BLUE BERRY 24X25G",
+    "GNameC": "",
+    "GSalePrice": 12000.0,
+    "GUpdateTime": "2026-12-08T19:16:48",
     "Foto": ""
   },
   {
@@ -14979,16 +15011,16 @@
     "GBarcode": "7790580199906",
     "GNameX": "MOGUL OSITOS 12X30G",
     "GNameC": "",
-    "GSalePrice": 6500.0,
-    "GUpdateTime": "2026-09-22T15:04:08",
+    "GSalePrice": 7400.0,
+    "GUpdateTime": "2026-12-08T18:54:10",
     "Foto": ""
   },
   {
     "GBarcode": "7790580617806",
     "GNameX": "MOGUL PIECITOS 12X30G",
     "GNameC": "",
-    "GSalePrice": 6500.0,
-    "GUpdateTime": "2026-09-22T15:01:41",
+    "GSalePrice": 7400.0,
+    "GUpdateTime": "2026-12-08T18:53:58",
     "Foto": ""
   },
   {
@@ -15003,8 +15035,8 @@
     "GBarcode": "7790580200107",
     "GNameX": "MOGUL TIBURONCITOS 12X30G",
     "GNameC": "",
-    "GSalePrice": 6500.0,
-    "GUpdateTime": "2026-09-22T15:02:43",
+    "GSalePrice": 7400.0,
+    "GUpdateTime": "2026-12-08T18:53:39",
     "Foto": ""
   },
   {
@@ -15411,88 +15443,112 @@
     "GBarcode": "7798052361332",
     "GNameX": "NIKITOS BUBY QUESO 220G",
     "GNameC": "",
-    "GSalePrice": 2050.0,
-    "GUpdateTime": "2026-11-13T21:29:30",
+    "GSalePrice": 2100.0,
+    "GUpdateTime": "2026-12-09T09:42:31",
     "Foto": ""
   },
   {
     "GBarcode": "7798052362032",
     "GNameX": "NIKITOS PAPAS 120G",
     "GNameC": "",
-    "GSalePrice": 1900.0,
-    "GUpdateTime": "2026-11-13T21:33:06",
+    "GSalePrice": 2000.0,
+    "GUpdateTime": "2026-12-09T09:33:39",
     "Foto": ""
   },
   {
     "GBarcode": "7798052360922",
     "GNameX": "NIKITOS PAPAS AMERICANO 65G",
     "GNameC": "",
-    "GSalePrice": 1050.0,
-    "GUpdateTime": "2026-11-13T21:34:22",
+    "GSalePrice": 1100.0,
+    "GUpdateTime": "2026-12-09T09:55:43",
     "Foto": ""
   },
   {
     "GBarcode": "7798052362179",
     "GNameX": "NIKITOS PAPAS CLASICO 450G",
     "GNameC": "",
-    "GSalePrice": 6500.0,
-    "GUpdateTime": "2026-11-13T21:21:06",
+    "GSalePrice": 6650.0,
+    "GUpdateTime": "2026-12-09T09:45:37",
     "Foto": ""
   },
   {
     "GBarcode": "7798052363664",
     "GNameX": "NIKITOS PAPAS CLASICO 65G",
     "GNameC": "",
-    "GSalePrice": 1050.0,
-    "GUpdateTime": "2026-11-13T21:34:12",
+    "GSalePrice": 1100.0,
+    "GUpdateTime": "2026-12-09T09:55:27",
     "Foto": ""
   },
   {
     "GBarcode": "7798052362896",
     "GNameX": "NIKITOS PAPAS FRITAS CHEDDAR 65G",
     "GNameC": "",
-    "GSalePrice": 1300.0,
-    "GUpdateTime": "2026-11-13T21:30:33",
+    "GSalePrice": 1350.0,
+    "GUpdateTime": "2026-12-09T09:54:46",
     "Foto": ""
   },
   {
     "GBarcode": "7798052361127",
     "GNameX": "NIKITOS PAPAS FRITAS CLASICO 280G",
     "GNameC": "",
-    "GSalePrice": 4200.0,
-    "GUpdateTime": "2026-11-13T21:30:59",
+    "GSalePrice": 4400.0,
+    "GUpdateTime": "2026-12-09T09:35:00",
     "Foto": ""
   },
   {
     "GBarcode": "7798052362902",
     "GNameX": "NIKITOS PAPAS FRITAS JAMON SERRANO 65G",
     "GNameC": "",
-    "GSalePrice": 1300.0,
-    "GUpdateTime": "2026-11-13T21:32:02",
+    "GSalePrice": 1350.0,
+    "GUpdateTime": "2026-12-09T09:54:26",
     "Foto": ""
   },
   {
     "GBarcode": "7798052361950",
     "GNameX": "NIKITOS PAPAS FRITAS KETCHUPY BARBACOA 65G",
     "GNameC": "",
-    "GSalePrice": 1300.0,
-    "GUpdateTime": "2026-11-13T21:32:10",
+    "GSalePrice": 1350.0,
+    "GUpdateTime": "2026-12-09T09:36:17",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7798052361912",
+    "GNameX": "NIKITOS PAPAS FRITAS PICANTE 65G",
+    "GNameC": "",
+    "GSalePrice": 1350.0,
+    "GUpdateTime": "2026-12-09T09:30:40",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7798052363763",
+    "GNameX": "NIKITOS PAPAS PAY 70G",
+    "GNameC": "",
+    "GSalePrice": 1100.0,
+    "GUpdateTime": "2026-12-09T09:53:00",
     "Foto": ""
   },
   {
     "GBarcode": "7798052363121",
     "GNameX": "NIKITOS PIZZITOS 80G",
     "GNameC": "",
-    "GSalePrice": 650.0,
-    "GUpdateTime": "2026-11-13T21:32:31",
+    "GSalePrice": 700.0,
+    "GUpdateTime": "2026-12-09T09:57:11",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7798052360908",
+    "GNameX": "NIKITOS SNACKS AMERICANO 450G",
+    "GNameC": "",
+    "GSalePrice": 6650.0,
+    "GUpdateTime": "2026-12-09T09:48:11",
     "Foto": ""
   },
   {
     "GBarcode": "7798052363152",
     "GNameX": "NIKITOS TUTUCA 80G",
     "GNameC": "",
-    "GSalePrice": 770.0,
-    "GUpdateTime": "2026-11-13T21:19:56",
+    "GSalePrice": 950.0,
+    "GUpdateTime": "2026-12-09T09:56:42",
     "Foto": ""
   },
   {
@@ -15588,7 +15644,7 @@
     "GNameX": "OBLEA BON O BON BLANCO 20UX30G",
     "GNameC": "",
     "GSalePrice": 21300.0,
-    "GUpdateTime": "2026-10-30T08:47:13",
+    "GUpdateTime": "2026-12-08T19:28:00",
     "Foto": ""
   },
   {
@@ -16020,7 +16076,7 @@
     "GNameX": "PAN DULCE DON LORENZO C/FRUTAS 400G",
     "GNameC": "",
     "GSalePrice": 2300.0,
-    "GUpdateTime": "2026-11-10T10:52:01",
+    "GUpdateTime": "2026-12-09T12:38:13",
     "Foto": ""
   },
   {
@@ -16028,7 +16084,7 @@
     "GNameX": "PAN DULCE DON LORENZO CON CHIPS 400G",
     "GNameC": "",
     "GSalePrice": 2400.0,
-    "GUpdateTime": "2026-11-10T12:09:30",
+    "GUpdateTime": "2026-12-09T12:35:38",
     "Foto": ""
   },
   {
@@ -17776,19 +17832,19 @@
     "Foto": ""
   },
   {
-    "GBarcode": "7791293041735",
-    "GNameX": "REXONA AER.WOMEN NUTRITIVE 150ML",
-    "GNameC": "",
-    "GSalePrice": 3500.0,
-    "GUpdateTime": "2026-01-17T13:24:06",
-    "Foto": ""
-  },
-  {
     "GBarcode": "7791293045566",
     "GNameX": "REXONA AER.WOMEN NUTRITIVE 150ML",
     "GNameC": "",
     "GSalePrice": 3500.0,
     "GUpdateTime": "2026-01-17T13:24:14",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7791293041735",
+    "GNameX": "REXONA AER.WOMEN NUTRITIVE 150ML",
+    "GNameC": "",
+    "GSalePrice": 3500.0,
+    "GUpdateTime": "2026-01-17T13:24:06",
     "Foto": ""
   },
   {
@@ -18435,56 +18491,64 @@
     "GBarcode": "7790580716806",
     "GNameX": "SALADIX CALABRESA 100G",
     "GNameC": "",
-    "GSalePrice": 1550.0,
-    "GUpdateTime": "2026-01-12T16:01:17",
+    "GSalePrice": 1800.0,
+    "GUpdateTime": "2026-12-08T19:53:33",
     "Foto": ""
   },
   {
     "GBarcode": "7790040133891",
     "GNameX": "SALADIX CHEDDAR 100G",
     "GNameC": "",
-    "GSalePrice": 1550.0,
-    "GUpdateTime": "2026-01-12T16:01:27",
+    "GSalePrice": 1800.0,
+    "GUpdateTime": "2026-12-08T19:53:48",
     "Foto": ""
   },
   {
     "GBarcode": "7790040141254",
     "GNameX": "SALADIX FUEGO 100G",
     "GNameC": "",
-    "GSalePrice": 1550.0,
-    "GUpdateTime": "2026-01-12T16:01:36",
+    "GSalePrice": 1800.0,
+    "GUpdateTime": "2026-12-08T19:53:59",
     "Foto": ""
   },
   {
     "GBarcode": "7790040132948",
     "GNameX": "SALADIX FUGAZZETA 100G",
     "GNameC": "",
-    "GSalePrice": 1550.0,
-    "GUpdateTime": "2026-01-12T16:01:46",
+    "GSalePrice": 1800.0,
+    "GUpdateTime": "2026-12-08T19:54:08",
     "Foto": ""
   },
   {
     "GBarcode": "7790580716707",
     "GNameX": "SALADIX JAMON 100G",
     "GNameC": "",
-    "GSalePrice": 1550.0,
-    "GUpdateTime": "2026-01-12T16:01:55",
+    "GSalePrice": 1800.0,
+    "GUpdateTime": "2026-12-08T19:54:18",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790040153172",
+    "GNameX": "SALADIX PAPA ORIGINAL 130G",
+    "GNameC": "",
+    "GSalePrice": 2000.0,
+    "GUpdateTime": "2026-12-08T19:47:10",
     "Foto": ""
   },
   {
     "GBarcode": "7790580717407",
     "GNameX": "SALADIX PARMESANO 100G",
     "GNameC": "",
-    "GSalePrice": 1550.0,
-    "GUpdateTime": "2026-01-12T16:02:03",
+    "GSalePrice": 1800.0,
+    "GUpdateTime": "2026-12-08T19:54:28",
     "Foto": ""
   },
   {
     "GBarcode": "7790580697303",
     "GNameX": "SALADIX PIZZA 100G",
     "GNameC": "",
-    "GSalePrice": 1550.0,
-    "GUpdateTime": "2026-01-12T16:02:14",
+    "GSalePrice": 1800.0,
+    "GUpdateTime": "2026-12-08T19:54:44",
     "Foto": ""
   },
   {
@@ -18499,16 +18563,16 @@
     "GBarcode": "7790040137714",
     "GNameX": "SALADIX QUESO 100G",
     "GNameC": "",
-    "GSalePrice": 1550.0,
-    "GUpdateTime": "2026-01-12T16:02:24",
+    "GSalePrice": 1800.0,
+    "GUpdateTime": "2026-12-08T19:54:52",
     "Foto": ""
   },
   {
     "GBarcode": "7790040147775",
     "GNameX": "SALADIX XTRA PICANTE 100G",
     "GNameC": "",
-    "GSalePrice": 1550.0,
-    "GUpdateTime": "2026-01-12T16:02:32",
+    "GSalePrice": 1800.0,
+    "GUpdateTime": "2026-12-08T19:55:01",
     "Foto": ""
   },
   {
@@ -19371,8 +19435,8 @@
     "GBarcode": "7790895000447",
     "GNameX": "SPRITE 1.5L",
     "GNameC": "",
-    "GSalePrice": 3400.0,
-    "GUpdateTime": "2026-09-07T08:06:11",
+    "GSalePrice": 3550.0,
+    "GUpdateTime": "2026-12-08T17:40:04",
     "Foto": ""
   },
   {
@@ -19395,8 +19459,8 @@
     "GBarcode": "7790895001000",
     "GNameX": "SPRITE LIMA LIMON 2.25L",
     "GNameC": "",
-    "GSalePrice": 4500.0,
-    "GUpdateTime": "2026-09-07T08:07:33",
+    "GSalePrice": 4700.0,
+    "GUpdateTime": "2026-12-08T17:41:09",
     "Foto": ""
   },
   {
@@ -19517,6 +19581,14 @@
     "GNameC": "",
     "GSalePrice": 1500.0,
     "GUpdateTime": "2026-08-05T13:50:23",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "0188",
+    "GNameX": "SURTIDO BAGLEY 21X398G",
+    "GNameC": "",
+    "GSalePrice": 57000.0,
+    "GUpdateTime": "2026-12-08T19:49:56",
     "Foto": ""
   },
   {
@@ -20216,6 +20288,14 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7790580142308",
+    "GNameX": "TOPLINE REGULAR 20X6.7G",
+    "GNameC": "",
+    "GSalePrice": 7100.0,
+    "GUpdateTime": "2026-12-08T18:13:58",
+    "Foto": ""
+  },
+  {
     "GBarcode": "77916419",
     "GNameX": "TOPLINE REGULAR SABOR 3 POR",
     "GNameC": "",
@@ -20227,72 +20307,72 @@
     "GBarcode": "7790580361204",
     "GNameX": "TOPLINE SEVEN 16X14G",
     "GNameC": "",
-    "GSalePrice": 14200.0,
-    "GUpdateTime": "2026-10-20T08:29:46",
+    "GSalePrice": 15300.0,
+    "GUpdateTime": "2026-12-08T18:08:24",
     "Foto": ""
   },
   {
     "GBarcode": "7790580137922",
     "GNameX": "TOPLINE SEVEN BUBBLE 16X14G",
     "GNameC": "",
-    "GSalePrice": 14200.0,
-    "GUpdateTime": "2026-10-20T08:32:56",
+    "GSalePrice": 15300.0,
+    "GUpdateTime": "2026-12-08T18:08:35",
     "Foto": ""
   },
   {
     "GBarcode": "7790580326906",
     "GNameX": "TOPLINE SEVEN MANDARINE 16X14G",
     "GNameC": "",
-    "GSalePrice": 14200.0,
-    "GUpdateTime": "2026-10-20T08:30:37",
+    "GSalePrice": 15300.0,
+    "GUpdateTime": "2026-12-08T18:08:46",
     "Foto": ""
   },
   {
     "GBarcode": "7790580123345",
     "GNameX": "TOPLINE SEVEN MENTHOL 16X14G",
     "GNameC": "",
-    "GSalePrice": 14200.0,
-    "GUpdateTime": "2026-10-20T10:55:55",
+    "GSalePrice": 15300.0,
+    "GUpdateTime": "2026-12-08T18:08:59",
     "Foto": ""
   },
   {
     "GBarcode": "7790580109189",
     "GNameX": "TOPLINE SEVEN SANDIA 16X14G",
     "GNameC": "",
-    "GSalePrice": 14200.0,
-    "GUpdateTime": "2026-10-20T08:30:27",
+    "GSalePrice": 15300.0,
+    "GUpdateTime": "2026-12-08T18:09:25",
     "Foto": ""
   },
   {
     "GBarcode": "7790580877736",
     "GNameX": "TOPLINE SEVEN STRAWBERRY 16X14G",
     "GNameC": "",
-    "GSalePrice": 14200.0,
-    "GUpdateTime": "2026-10-20T08:33:07",
+    "GSalePrice": 15300.0,
+    "GUpdateTime": "2026-12-08T18:09:34",
     "Foto": ""
   },
   {
     "GBarcode": "7790580511104",
     "GNameX": "TOPLINE SEVEN VIBR.STRAWERRY 16X14G",
     "GNameC": "",
-    "GSalePrice": 14200.0,
-    "GUpdateTime": "2026-10-20T08:33:16",
+    "GSalePrice": 15300.0,
+    "GUpdateTime": "2026-12-08T18:09:45",
     "Foto": ""
   },
   {
     "GBarcode": "7790580104252",
     "GNameX": "TOPLINE SEVEN VIOLET CHERRY 16X14G",
     "GNameC": "",
-    "GSalePrice": 14200.0,
-    "GUpdateTime": "2026-10-20T08:33:23",
+    "GSalePrice": 15300.0,
+    "GUpdateTime": "2026-12-08T18:09:56",
     "Foto": ""
   },
   {
     "GBarcode": "7790580317607",
     "GNameX": "TOPLINE SEVEN X-PLOSIVE MINT 16X14G",
     "GNameC": "",
-    "GSalePrice": 14200.0,
-    "GUpdateTime": "2026-10-20T08:30:18",
+    "GSalePrice": 15300.0,
+    "GUpdateTime": "2026-12-08T18:10:08",
     "Foto": ""
   },
   {
@@ -20747,8 +20827,8 @@
     "GBarcode": "17790580401310",
     "GNameX": "TURRON Y MANI 50X25G",
     "GNameC": "",
-    "GSalePrice": 12500.0,
-    "GUpdateTime": "2026-10-30T09:35:19",
+    "GSalePrice": 13000.0,
+    "GUpdateTime": "2026-12-08T19:22:46",
     "Foto": ""
   },
   {
