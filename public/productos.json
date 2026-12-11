@@ -475,8 +475,8 @@
     "GBarcode": "514",
     "GNameX": "AGUA SABORIZADO PLACER 1.5L X 6U",
     "GNameC": "SABORIZADO",
-    "GSalePrice": 5700.0,
-    "GUpdateTime": "2026-11-21T08:48:17",
+    "GSalePrice": 6000.0,
+    "GUpdateTime": "2026-12-10T08:40:32",
     "Foto": ""
   },
   {
@@ -1493,6 +1493,22 @@
     "GNameC": "",
     "GSalePrice": 41000.0,
     "GUpdateTime": "2026-04-25T10:16:05",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "9314012",
+    "GNameX": "ANANA FIZZ DEL VALLE 6X720CC",
+    "GNameC": "ESPUMANTE",
+    "GSalePrice": 19000.0,
+    "GUpdateTime": "2026-12-10T12:57:34",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790154000027",
+    "GNameX": "ANANA FIZZ DEL VALLE 720ML",
+    "GNameC": "",
+    "GSalePrice": 3600.0,
+    "GUpdateTime": "2026-12-10T12:32:25",
     "Foto": ""
   },
   {
@@ -3739,8 +3755,8 @@
     "GBarcode": "9317001",
     "GNameX": "CELUSAL FINA 500GX30U",
     "GNameC": "",
-    "GSalePrice": 27000.0,
-    "GUpdateTime": "2026-05-21T18:02:55",
+    "GSalePrice": 32200.0,
+    "GUpdateTime": "2026-12-10T12:59:54",
     "Foto": ""
   },
   {
@@ -4928,14 +4944,6 @@
     "Foto": ""
   },
   {
-    "GBarcode": "9314012",
-    "GNameX": "CH ANANA FIZZ DEL VALLE 6X720CC",
-    "GNameC": "ESPUMANTE",
-    "GSalePrice": 14800.0,
-    "GUpdateTime": "2026-03-13T10:19:12",
-    "Foto": ""
-  },
-  {
     "GBarcode": "9314011",
     "GNameX": "CH FRESA FIZZ DEL VALLE 6X720CC",
     "GNameC": "ESPUMANTE",
@@ -4947,8 +4955,8 @@
     "GBarcode": "9311069",
     "GNameX": "CH LA VICTORIA ANANA FIZZ 6X720ML",
     "GNameC": "ESPUMANTE",
-    "GSalePrice": 18000.0,
-    "GUpdateTime": "2026-04-30T13:11:44",
+    "GSalePrice": 23500.0,
+    "GUpdateTime": "2026-12-10T12:30:45",
     "Foto": ""
   },
   {
@@ -4972,7 +4980,7 @@
     "GNameX": "CH SIDRA DEL VALLE 6X720CC",
     "GNameC": "ESPUMANTE",
     "GSalePrice": 15000.0,
-    "GUpdateTime": "2026-07-27T14:15:56",
+    "GUpdateTime": "2026-12-10T12:58:31",
     "Foto": ""
   },
   {
@@ -7140,7 +7148,7 @@
     "GNameX": "ENERG.SPEED XL 12X473ML",
     "GNameC": "ENERGIZANTE",
     "GSalePrice": 25000.0,
-    "GUpdateTime": "2026-10-21T14:19:30",
+    "GUpdateTime": "2026-12-10T10:18:24",
     "Foto": ""
   },
   {
@@ -11749,6 +11757,14 @@
     "GNameC": "",
     "GSalePrice": 1500.0,
     "GUpdateTime": "2026-06-06T08:36:28",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7792316000036",
+    "GNameX": "LA VICTORIA ANANA FIZZ 720ML",
+    "GNameC": "",
+    "GSalePrice": 4200.0,
+    "GUpdateTime": "2026-12-10T12:32:46",
     "Foto": ""
   },
   {
@@ -18451,8 +18467,8 @@
     "GBarcode": "7790072001014",
     "GNameX": "SAL FINO CELUSAL PAQ.500G",
     "GNameC": "",
-    "GSalePrice": 930.0,
-    "GUpdateTime": "2026-05-29T11:28:39",
+    "GSalePrice": 1200.0,
+    "GUpdateTime": "2026-12-10T13:00:04",
     "Foto": ""
   },
   {
@@ -19157,6 +19173,14 @@
     "GNameC": "",
     "GSalePrice": 5450.0,
     "GUpdateTime": "2026-06-02T12:44:36",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790154000652",
+    "GNameX": "SIDRA DEL VALLE 720CC",
+    "GNameC": "",
+    "GSalePrice": 2600.0,
+    "GUpdateTime": "2026-12-10T12:58:51",
     "Foto": ""
   },
   {
@@ -21232,6 +21256,14 @@
     "Foto": ""
   },
   {
+    "GBarcode": "9511010",
+    "GNameX": "VINO BALBO BLANCO DULCE 6X1.125L",
+    "GNameC": "",
+    "GSalePrice": 12800.0,
+    "GUpdateTime": "2026-12-10T10:07:00",
+    "Foto": ""
+  },
+  {
     "GBarcode": "17790036001422",
     "GNameX": "VINO BODEGA PRIVADA MALBEC 6X750ML",
     "GNameC": "",
@@ -22451,16 +22483,16 @@
     "GBarcode": "9314004",
     "GNameX": "VODKA SMIRNOFF LATA SABORES 473MLX24",
     "GNameC": "BAR",
-    "GSalePrice": 56000.0,
-    "GUpdateTime": "2026-09-09T10:30:44",
+    "GSalePrice": 57000.0,
+    "GUpdateTime": "2026-12-09T14:13:28",
     "Foto": ""
   },
   {
     "GBarcode": "9314003",
     "GNameX": "VODKA SMIRNOFF LATA SABORES 473MLX6",
     "GNameC": "",
-    "GSalePrice": 14600.0,
-    "GUpdateTime": "2026-09-09T10:30:59",
+    "GSalePrice": 15100.0,
+    "GUpdateTime": "2026-12-09T14:13:59",
     "Foto": ""
   },
   {
@@ -22475,8 +22507,8 @@
     "GBarcode": "1234",
     "GNameX": "VODKA SMIRNOFF SABOR 6X700ML",
     "GNameC": "",
-    "GSalePrice": 43000.0,
-    "GUpdateTime": "2026-09-25T11:30:37",
+    "GSalePrice": 46000.0,
+    "GUpdateTime": "2026-12-09T14:48:33",
     "Foto": ""
   },
   {
@@ -22683,24 +22715,24 @@
     "GBarcode": "7791130962407",
     "GNameX": "WOOLITE BEBE A MANO 450 ML",
     "GNameC": "",
-    "GSalePrice": 3100.0,
-    "GUpdateTime": "2026-05-12T12:47:11",
+    "GSalePrice": 3200.0,
+    "GUpdateTime": "2026-12-09T14:24:17",
     "Foto": ""
   },
   {
     "GBarcode": "7791130963503",
     "GNameX": "WOOLITE ROPA COLOR DP 450ML",
     "GNameC": "",
-    "GSalePrice": 3100.0,
-    "GUpdateTime": "2026-05-12T12:55:48",
+    "GSalePrice": 3200.0,
+    "GUpdateTime": "2026-12-09T14:23:01",
     "Foto": ""
   },
   {
     "GBarcode": "7791130963459",
     "GNameX": "WOOLITE SEDA Y LANA 450ML",
     "GNameC": "",
-    "GSalePrice": 3100.0,
-    "GUpdateTime": "2026-05-12T12:47:25",
+    "GSalePrice": 3200.0,
+    "GUpdateTime": "2026-12-09T14:23:15",
     "Foto": ""
   },
   {
@@ -22869,6 +22901,22 @@
     "GNameC": "",
     "GSalePrice": 1760.0,
     "GUpdateTime": "2026-05-22T13:50:38",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "9317123",
+    "GNameX": "YERBA PIPORE TRADICIONAL 10X500G",
+    "GNameC": "",
+    "GSalePrice": 14800.0,
+    "GUpdateTime": "2026-12-10T10:15:35",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7793750009838",
+    "GNameX": "YERBA PIPORE TRADICIONAL 500G",
+    "GNameC": "",
+    "GSalePrice": 1700.0,
+    "GUpdateTime": "2026-12-10T08:11:22",
     "Foto": ""
   },
   {
