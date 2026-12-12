@@ -475,8 +475,8 @@
     "GBarcode": "514",
     "GNameX": "AGUA SABORIZADO PLACER 1.5L X 6U",
     "GNameC": "SABORIZADO",
-    "GSalePrice": 6000.0,
-    "GUpdateTime": "2026-12-10T08:40:32",
+    "GSalePrice": 5700.0,
+    "GUpdateTime": "2026-12-11T12:22:37",
     "Foto": ""
   },
   {
@@ -484,7 +484,7 @@
     "GNameX": "AGUA SABORIZADO PLACER 12X500ML",
     "GNameC": "SABORIZADO",
     "GSalePrice": 6000.0,
-    "GUpdateTime": "2026-11-21T08:48:27",
+    "GUpdateTime": "2026-12-11T12:22:16",
     "Foto": ""
   },
   {
@@ -1244,7 +1244,7 @@
     "GNameX": "ALICANTE LOMO DE ATUN AL AGUA 170G",
     "GNameC": "",
     "GSalePrice": 4500.0,
-    "GUpdateTime": "2026-09-29T10:22:19",
+    "GUpdateTime": "2026-12-11T10:19:11",
     "Foto": ""
   },
   {
@@ -1252,7 +1252,7 @@
     "GNameX": "ALICANTE LOMO DE ATUN EN ACEITE 170G",
     "GNameC": "",
     "GSalePrice": 4500.0,
-    "GUpdateTime": "2026-09-29T10:21:15",
+    "GUpdateTime": "2026-12-11T10:19:20",
     "Foto": ""
   },
   {
@@ -1579,8 +1579,8 @@
     "GBarcode": "9314023",
     "GNameX": "APERIT. CAMPARI 12X750ML",
     "GNameC": "BAR",
-    "GSalePrice": 101000.0,
-    "GUpdateTime": "2026-09-17T09:59:39",
+    "GSalePrice": 120000.0,
+    "GUpdateTime": "2026-12-10T14:46:02",
     "Foto": ""
   },
   {
@@ -1603,8 +1603,8 @@
     "GBarcode": "7790950000160",
     "GNameX": "APERIT. GANCIA 950ML",
     "GNameC": "",
-    "GSalePrice": 7000.0,
-    "GUpdateTime": "2026-11-26T11:49:16",
+    "GSalePrice": 7600.0,
+    "GUpdateTime": "2026-12-10T14:46:40",
     "Foto": ""
   },
   {
@@ -1643,8 +1643,8 @@
     "GBarcode": "7891136057029",
     "GNameX": "APERITIVO APEROL 750ML",
     "GNameC": "",
-    "GSalePrice": 8000.0,
-    "GUpdateTime": "2026-03-30T13:18:48",
+    "GSalePrice": 8500.0,
+    "GUpdateTime": "2026-12-11T11:36:42",
     "Foto": ""
   },
   {
@@ -3571,8 +3571,8 @@
     "GBarcode": "7791200200781",
     "GNameX": "CAMPARI 750ML",
     "GNameC": "",
-    "GSalePrice": 8800.0,
-    "GUpdateTime": "2026-09-17T10:00:00",
+    "GSalePrice": 11200.0,
+    "GUpdateTime": "2026-12-10T14:45:15",
     "Foto": ""
   },
   {
@@ -4944,14 +4944,6 @@
     "Foto": ""
   },
   {
-    "GBarcode": "9314011",
-    "GNameX": "CH FRESA FIZZ DEL VALLE 6X720CC",
-    "GNameC": "ESPUMANTE",
-    "GSalePrice": 15000.0,
-    "GUpdateTime": "2026-03-13T10:19:05",
-    "Foto": ""
-  },
-  {
     "GBarcode": "9311069",
     "GNameX": "CH LA VICTORIA ANANA FIZZ 6X720ML",
     "GNameC": "ESPUMANTE",
@@ -4973,14 +4965,6 @@
     "GNameC": "ESPUMANTE",
     "GSalePrice": 46000.0,
     "GUpdateTime": "2026-10-26T10:17:06",
-    "Foto": ""
-  },
-  {
-    "GBarcode": "9314010",
-    "GNameX": "CH SIDRA DEL VALLE 6X720CC",
-    "GNameC": "ESPUMANTE",
-    "GSalePrice": 15000.0,
-    "GUpdateTime": "2026-12-10T12:58:31",
     "Foto": ""
   },
   {
@@ -6557,6 +6541,14 @@
     "GNameC": "",
     "GSalePrice": 3750.0,
     "GUpdateTime": "2026-05-21T12:27:08",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "9314031",
+    "GNameX": "DR LEMON GREEN APPLE 12X1L",
+    "GNameC": "",
+    "GSalePrice": 25000.0,
+    "GUpdateTime": "2026-12-11T11:43:00",
     "Foto": ""
   },
   {
@@ -8176,6 +8168,14 @@
     "Foto": ""
   },
   {
+    "GBarcode": "9314011",
+    "GNameX": "FRESA FIZZ DEL VALLE 6X720CC",
+    "GNameC": "ESPUMANTE",
+    "GSalePrice": 19000.0,
+    "GUpdateTime": "2026-12-11T12:36:32",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7790036008974",
     "GNameX": "FRESH LIMON 1.5L",
     "GNameC": "",
@@ -8555,8 +8555,8 @@
     "GBarcode": "9314015",
     "GNameX": "GANCIA AMERICANO 12X950ML",
     "GNameC": "BAR",
-    "GSalePrice": 79200.0,
-    "GUpdateTime": "2026-11-19T08:08:53",
+    "GSalePrice": 82800.0,
+    "GUpdateTime": "2026-12-10T14:47:04",
     "Foto": ""
   },
   {
@@ -13700,7 +13700,7 @@
     "GNameX": "LV TE VERDE 20UN.",
     "GNameC": "",
     "GSalePrice": 1550.0,
-    "GUpdateTime": "2026-09-05T11:13:22",
+    "GUpdateTime": "2026-12-11T10:16:38",
     "Foto": ""
   },
   {
@@ -13963,16 +13963,16 @@
     "GBarcode": "7797123001115",
     "GNameX": "MANI PELADO PEIPO 700G",
     "GNameC": "",
-    "GSalePrice": 5450.0,
-    "GUpdateTime": "2026-07-18T10:13:17",
+    "GSalePrice": 6700.0,
+    "GUpdateTime": "2026-12-11T12:03:28",
     "Foto": ""
   },
   {
     "GBarcode": "7797123001085",
     "GNameX": "MANI SALADO PEIPO 700G",
     "GNameC": "",
-    "GSalePrice": 5300.0,
-    "GUpdateTime": "2026-07-18T10:13:37",
+    "GSalePrice": 6500.0,
+    "GUpdateTime": "2026-12-11T12:03:12",
     "Foto": ""
   },
   {
@@ -16259,8 +16259,8 @@
     "GBarcode": "7797123001559",
     "GNameX": "PAPAS PEIPO CHEDDAR 330G",
     "GNameC": "",
-    "GSalePrice": 5600.0,
-    "GUpdateTime": "2026-06-27T09:42:05",
+    "GSalePrice": 7100.0,
+    "GUpdateTime": "2026-12-11T12:03:46",
     "Foto": ""
   },
   {
@@ -19176,6 +19176,14 @@
     "Foto": ""
   },
   {
+    "GBarcode": "9314010",
+    "GNameX": "SIDRA DEL VALLE 6X720CC",
+    "GNameC": "ESPUMANTE",
+    "GSalePrice": 15000.0,
+    "GUpdateTime": "2026-12-11T12:37:13",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7790154000652",
     "GNameX": "SIDRA DEL VALLE 720CC",
     "GNameC": "",
@@ -19648,6 +19656,14 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7790704070357",
+    "GNameX": "SUTER EXTRA DULCE 750ML",
+    "GNameC": "",
+    "GSalePrice": 4500.0,
+    "GUpdateTime": "2026-12-10T15:07:51",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7790360026606",
     "GNameX": "SWIFT CLASICA 160G",
     "GNameC": "",
@@ -19896,6 +19912,14 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7790150255049",
+    "GNameX": "TE LV ESPECIAL ROJO 20SAQ.",
+    "GNameC": "",
+    "GSalePrice": 2100.0,
+    "GUpdateTime": "2026-12-11T10:16:02",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7790150370100",
     "GNameX": "TE LV INSPIRAR 25SAQ.",
     "GNameC": "",
@@ -19933,6 +19957,14 @@
     "GNameC": "",
     "GSalePrice": 1960.0,
     "GUpdateTime": "2026-01-15T11:22:31",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "77901503565299",
+    "GNameX": "TE LVVERDE JENGIBRE 20S",
+    "GNameC": "",
+    "GSalePrice": 2100.0,
+    "GUpdateTime": "2026-12-11T10:18:39",
     "Foto": ""
   },
   {
@@ -20755,8 +20787,8 @@
     "GBarcode": "7797123001481",
     "GNameX": "TUBITOS PEIPO 300G",
     "GNameC": "",
-    "GSalePrice": 3200.0,
-    "GUpdateTime": "2026-06-27T09:43:57",
+    "GSalePrice": 4300.0,
+    "GUpdateTime": "2026-12-11T12:04:34",
     "Foto": ""
   },
   {
