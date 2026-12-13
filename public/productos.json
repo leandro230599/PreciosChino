@@ -3947,8 +3947,8 @@
     "GBarcode": "7798054012980",
     "GNameX": "CERVEZA 361 6X1L",
     "GNameC": "",
-    "GSalePrice": 9800.0,
-    "GUpdateTime": "2026-12-02T13:19:15",
+    "GSalePrice": 10000.0,
+    "GUpdateTime": "2026-12-12T07:58:08",
     "Foto": ""
   },
   {
@@ -4187,24 +4187,24 @@
     "GBarcode": "1235",
     "GNameX": "CERVEZA DEL PICO 6X1L",
     "GNameC": "CERVEZA",
-    "GSalePrice": 8500.0,
-    "GUpdateTime": "2026-12-02T13:05:10",
+    "GSalePrice": 9200.0,
+    "GUpdateTime": "2026-12-12T07:55:47",
     "Foto": ""
   },
   {
     "GBarcode": "9312051",
     "GNameX": "CERVEZA DEL PICO IPA 6X1L",
     "GNameC": "",
-    "GSalePrice": 9500.0,
-    "GUpdateTime": "2026-12-06T10:29:15",
+    "GSalePrice": 10600.0,
+    "GUpdateTime": "2026-12-12T07:56:27",
     "Foto": ""
   },
   {
     "GBarcode": "9312052",
     "GNameX": "CERVEZA DEL PICO ROJA 6X1L",
     "GNameC": "",
-    "GSalePrice": 9500.0,
-    "GUpdateTime": "2026-12-06T10:29:45",
+    "GSalePrice": 10600.0,
+    "GUpdateTime": "2026-12-12T07:56:58",
     "Foto": ""
   },
   {
@@ -5155,96 +5155,96 @@
     "GBarcode": "117",
     "GNameX": "CHESTER CAPS KS 10X20U",
     "GNameC": "",
-    "GSalePrice": 48600.0,
-    "GUpdateTime": "2026-08-08T08:29:52",
+    "GSalePrice": 52300.0,
+    "GUpdateTime": "2026-12-12T09:33:16",
     "Foto": ""
   },
   {
     "GBarcode": "77989949",
     "GNameX": "CHESTER PURPLE MOTION BOX 20UN",
     "GNameC": "",
-    "GSalePrice": 5700.0,
-    "GUpdateTime": "2026-08-08T08:30:10",
+    "GSalePrice": 6100.0,
+    "GUpdateTime": "2026-12-12T09:33:34",
     "Foto": ""
   },
   {
     "GBarcode": "77953483",
     "GNameX": "CHESTERFIELD 10",
     "GNameC": "",
-    "GSalePrice": 3400.0,
-    "GUpdateTime": "2026-08-08T08:30:23",
+    "GSalePrice": 3650.0,
+    "GUpdateTime": "2026-12-12T09:33:48",
     "Foto": ""
   },
   {
     "GBarcode": "111",
     "GNameX": "CHESTERFIELD 10X10U",
     "GNameC": "",
-    "GSalePrice": 31500.0,
-    "GUpdateTime": "2026-08-08T08:30:41",
+    "GSalePrice": 33700.0,
+    "GUpdateTime": "2026-12-12T09:33:57",
     "Foto": ""
   },
   {
     "GBarcode": "77953964",
     "GNameX": "CHESTERFIELD CAPS 10",
     "GNameC": "",
-    "GSalePrice": 3400.0,
-    "GUpdateTime": "2026-08-08T08:30:55",
+    "GSalePrice": 3650.0,
+    "GUpdateTime": "2026-12-12T09:34:13",
     "Foto": ""
   },
   {
     "GBarcode": "113",
     "GNameX": "CHESTERFIELD CAPS 10X10U",
     "GNameC": "",
-    "GSalePrice": 31500.0,
-    "GUpdateTime": "2026-08-08T08:31:05",
+    "GSalePrice": 33700.0,
+    "GUpdateTime": "2026-12-12T09:34:23",
     "Foto": ""
   },
   {
     "GBarcode": "112",
     "GNameX": "CHESTERFIELD CAPS BOX 10X20U",
     "GNameC": "",
-    "GSalePrice": 52800.0,
-    "GUpdateTime": "2026-08-08T08:31:50",
+    "GSalePrice": 56500.0,
+    "GUpdateTime": "2026-12-12T09:34:39",
     "Foto": ""
   },
   {
     "GBarcode": "77953957",
     "GNameX": "CHESTERFIELD CAPS BOX 20",
     "GNameC": "",
-    "GSalePrice": 5700.0,
-    "GUpdateTime": "2026-08-08T08:31:59",
+    "GSalePrice": 6100.0,
+    "GUpdateTime": "2026-12-12T09:34:47",
     "Foto": ""
   },
   {
     "GBarcode": "77983916",
-    "GNameX": "CHESTERFIELD CAPS KS 1UN",
+    "GNameX": "CHESTERFIELD CAPS KS 20UN",
     "GNameC": "",
-    "GSalePrice": 5300.0,
-    "GUpdateTime": "2026-08-08T08:32:13",
+    "GSalePrice": 5700.0,
+    "GUpdateTime": "2026-12-12T09:35:29",
     "Foto": ""
   },
   {
     "GBarcode": "77953513",
     "GNameX": "CHESTERFIELD COMUN KS 20",
     "GNameC": "",
-    "GSalePrice": 5300.0,
-    "GUpdateTime": "2026-08-08T08:32:25",
+    "GSalePrice": 5700.0,
+    "GUpdateTime": "2026-12-12T09:35:42",
     "Foto": ""
   },
   {
     "GBarcode": "77982476",
     "GNameX": "CHESTERFIELD CORAL MOTION BOX 20UN",
     "GNameC": "",
-    "GSalePrice": 5700.0,
-    "GUpdateTime": "2026-08-08T08:32:45",
+    "GSalePrice": 6100.0,
+    "GUpdateTime": "2026-12-12T09:35:58",
     "Foto": ""
   },
   {
     "GBarcode": "110",
     "GNameX": "CHESTERFIELD KS 10X20U",
     "GNameC": "",
-    "GSalePrice": 48600.0,
-    "GUpdateTime": "2026-08-08T08:32:58",
+    "GSalePrice": 52300.0,
+    "GUpdateTime": "2026-12-12T09:36:10",
     "Foto": ""
   },
   {
@@ -6376,6 +6376,14 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7317101",
+    "GNameX": "DIVERSION 21X400G",
+    "GNameC": "",
+    "GSalePrice": 53000.0,
+    "GUpdateTime": "2026-12-12T11:04:56",
+    "Foto": ""
+  },
+  {
     "GBarcode": "149",
     "GNameX": "DOLCHESTER 10X20U",
     "GNameC": "",
@@ -7091,8 +7099,8 @@
     "GBarcode": "1331",
     "GNameX": "ENERG. GATORADE 6X500ML",
     "GNameC": "ENERGIZANTE",
-    "GSalePrice": 8300.0,
-    "GUpdateTime": "2026-11-10T16:28:48",
+    "GSalePrice": 8800.0,
+    "GUpdateTime": "2026-12-11T19:25:03",
     "Foto": ""
   },
   {
@@ -14027,176 +14035,176 @@
     "GBarcode": "108",
     "GNameX": "MARLBORO 10X12U",
     "GNameC": "",
-    "GSalePrice": 38700.0,
-    "GUpdateTime": "2026-08-08T08:09:13",
+    "GSalePrice": 40600.0,
+    "GUpdateTime": "2026-12-12T09:25:39",
     "Foto": ""
   },
   {
     "GBarcode": "77983343",
     "GNameX": "MARLBORO 12U",
     "GNameC": "",
-    "GSalePrice": 4200.0,
-    "GUpdateTime": "2026-08-08T08:09:23",
+    "GSalePrice": 4400.0,
+    "GUpdateTime": "2026-12-12T09:25:48",
     "Foto": ""
   },
   {
     "GBarcode": "106",
     "GNameX": "MARLBORO BOX 10X20U",
     "GNameC": "",
-    "GSalePrice": 64800.0,
-    "GUpdateTime": "2026-08-08T08:09:37",
+    "GSalePrice": 68000.0,
+    "GUpdateTime": "2026-12-12T09:32:30",
     "Foto": ""
   },
   {
     "GBarcode": "77918482",
     "GNameX": "MARLBORO BOX 20",
     "GNameC": "",
-    "GSalePrice": 7000.0,
-    "GUpdateTime": "2026-08-08T08:09:46",
+    "GSalePrice": 7350.0,
+    "GUpdateTime": "2026-12-12T09:26:12",
     "Foto": ""
   },
   {
     "GBarcode": "77916433",
     "GNameX": "MARLBORO COMUN KS 20",
     "GNameC": "",
-    "GSalePrice": 6600.0,
-    "GUpdateTime": "2026-08-08T08:10:03",
+    "GSalePrice": 6900.0,
+    "GUpdateTime": "2026-12-12T09:26:23",
     "Foto": ""
   },
   {
     "GBarcode": "77987297",
     "GNameX": "MARLBORO CRAFTED BOX 20U",
     "GNameC": "",
-    "GSalePrice": 4600.0,
-    "GUpdateTime": "2026-08-08T08:10:53",
+    "GSalePrice": 5000.0,
+    "GUpdateTime": "2026-12-12T09:31:55",
     "Foto": ""
   },
   {
     "GBarcode": "134",
     "GNameX": "MARLBORO CRAFTED CAPS KS 10X20UN",
     "GNameC": "",
-    "GSalePrice": 38200.0,
-    "GUpdateTime": "2026-08-08T08:13:50",
+    "GSalePrice": 41800.0,
+    "GUpdateTime": "2026-12-12T09:31:40",
     "Foto": ""
   },
   {
     "GBarcode": "11113",
     "GNameX": "MARLBORO CRAFTED CORAL 10X20UN",
     "GNameC": "",
-    "GSalePrice": 42300.0,
-    "GUpdateTime": "2026-08-08T08:14:08",
+    "GSalePrice": 46000.0,
+    "GUpdateTime": "2026-12-12T09:31:29",
     "Foto": ""
   },
   {
     "GBarcode": "77989345",
     "GNameX": "MARLBORO CRAFTED CORAL BOX 20UN",
     "GNameC": "",
-    "GSalePrice": 4600.0,
-    "GUpdateTime": "2026-08-08T08:14:18",
+    "GSalePrice": 5000.0,
+    "GUpdateTime": "2026-12-12T09:31:20",
     "Foto": ""
   },
   {
     "GBarcode": "77988225",
     "GNameX": "MARLBORO CRAFTED FORWARD BOX 20U",
     "GNameC": "",
-    "GSalePrice": 4600.0,
-    "GUpdateTime": "2026-08-08T08:14:33",
+    "GSalePrice": 5000.0,
+    "GUpdateTime": "2026-12-12T09:31:11",
     "Foto": ""
   },
   {
     "GBarcode": "77987303",
     "GNameX": "MARLBORO CRAFTED KS 20U",
     "GNameC": "",
-    "GSalePrice": 4100.0,
-    "GUpdateTime": "2026-08-08T08:14:50",
+    "GSalePrice": 4500.0,
+    "GUpdateTime": "2026-12-12T09:30:57",
     "Foto": ""
   },
   {
     "GBarcode": "133",
     "GNameX": "MARLBORO CRAFTED RED BOX 10X20U",
     "GNameC": "",
-    "GSalePrice": 42300.0,
-    "GUpdateTime": "2026-08-08T08:15:03",
+    "GSalePrice": 46000.0,
+    "GUpdateTime": "2026-12-12T09:30:43",
     "Foto": ""
   },
   {
     "GBarcode": "132",
     "GNameX": "MARLBORO CRAFTED RED KS 10X20U",
     "GNameC": "",
-    "GSalePrice": 38200.0,
-    "GUpdateTime": "2026-08-08T08:15:18",
+    "GSalePrice": 41800.0,
+    "GUpdateTime": "2026-12-12T09:30:18",
     "Foto": ""
   },
   {
     "GBarcode": "77947550",
     "GNameX": "MARLBORO FOREST FUSION  BOX 20",
     "GNameC": "",
-    "GSalePrice": 7000.0,
-    "GUpdateTime": "2026-08-08T08:15:46",
+    "GSalePrice": 7350.0,
+    "GUpdateTime": "2026-12-12T09:28:44",
     "Foto": ""
   },
   {
     "GBarcode": "118",
     "GNameX": "MARLBORO FUSION  BOX 10X20U",
     "GNameC": "",
-    "GSalePrice": 64800.0,
-    "GUpdateTime": "2026-08-08T08:15:58",
+    "GSalePrice": 68000.0,
+    "GUpdateTime": "2026-12-12T09:28:34",
     "Foto": ""
   },
   {
     "GBarcode": "77978141",
     "GNameX": "MARLBORO FUSION BLAST 10",
     "GNameC": "",
-    "GSalePrice": 4200.0,
-    "GUpdateTime": "2026-08-08T08:16:15",
+    "GSalePrice": 4400.0,
+    "GUpdateTime": "2026-12-12T09:28:21",
     "Foto": ""
   },
   {
     "GBarcode": "136",
     "GNameX": "MARLBORO FUSION BLAST 10X10U",
     "GNameC": "",
-    "GSalePrice": 38700.0,
-    "GUpdateTime": "2026-08-08T08:16:28",
+    "GSalePrice": 40600.0,
+    "GUpdateTime": "2026-12-12T09:28:13",
     "Foto": ""
   },
   {
     "GBarcode": "77979667",
     "GNameX": "MARLBORO GARDEN FUSION BOX 20UN",
     "GNameC": "",
-    "GSalePrice": 7000.0,
-    "GUpdateTime": "2026-08-08T08:17:19",
+    "GSalePrice": 7350.0,
+    "GUpdateTime": "2026-12-12T09:27:52",
     "Foto": ""
   },
   {
     "GBarcode": "126",
     "GNameX": "MARLBORO ICE BLAST 10X20U",
     "GNameC": "",
-    "GSalePrice": 64800.0,
-    "GUpdateTime": "2026-08-08T08:17:37",
+    "GSalePrice": 68000.0,
+    "GUpdateTime": "2026-12-12T09:27:32",
     "Foto": ""
   },
   {
     "GBarcode": "77941015",
     "GNameX": "MARLBORO ICE BLAST 20U",
     "GNameC": "",
-    "GSalePrice": 7000.0,
-    "GUpdateTime": "2026-08-08T08:17:46",
+    "GSalePrice": 7350.0,
+    "GUpdateTime": "2026-12-12T09:27:22",
     "Foto": ""
   },
   {
     "GBarcode": "107",
     "GNameX": "MARLBORO KS 10X20U",
     "GNameC": "",
-    "GSalePrice": 60600.0,
-    "GUpdateTime": "2026-08-08T08:17:55",
+    "GSalePrice": 63800.0,
+    "GUpdateTime": "2026-12-12T09:26:45",
     "Foto": ""
   },
   {
     "GBarcode": "77968401",
     "GNameX": "MARLBORO VISTA BOX 20UN",
     "GNameC": "",
-    "GSalePrice": 7000.0,
-    "GUpdateTime": "2026-08-08T08:18:06",
+    "GSalePrice": 7350.0,
+    "GUpdateTime": "2026-12-12T09:27:07",
     "Foto": ""
   },
   {
@@ -16683,96 +16691,96 @@
     "GBarcode": "77981813",
     "GNameX": "PHILIP MORRIS 10",
     "GNameC": "",
-    "GSalePrice": 3800.0,
-    "GUpdateTime": "2026-08-08T08:18:56",
+    "GSalePrice": 4000.0,
+    "GUpdateTime": "2026-12-12T09:19:15",
     "Foto": ""
   },
   {
     "GBarcode": "103",
     "GNameX": "PHILIP MORRIS 10X10U",
     "GNameC": "",
-    "GSalePrice": 35100.0,
-    "GUpdateTime": "2026-08-08T08:19:06",
+    "GSalePrice": 37300.0,
+    "GUpdateTime": "2026-12-12T09:19:27",
     "Foto": ""
   },
   {
     "GBarcode": "101",
     "GNameX": "PHILIP MORRIS BOX 10X20U",
     "GNameC": "",
-    "GSalePrice": 59000.0,
-    "GUpdateTime": "2026-08-08T08:19:22",
+    "GSalePrice": 62700.0,
+    "GUpdateTime": "2026-12-12T09:19:43",
     "Foto": ""
   },
   {
     "GBarcode": "77912954",
     "GNameX": "PHILIP MORRIS BOX 20",
     "GNameC": "",
-    "GSalePrice": 6400.0,
-    "GUpdateTime": "2026-08-08T08:20:28",
+    "GSalePrice": 6800.0,
+    "GUpdateTime": "2026-12-12T09:19:52",
     "Foto": ""
   },
   {
     "GBarcode": "77971913",
     "GNameX": "PHILIP MORRIS CAPS 10",
     "GNameC": "",
-    "GSalePrice": 3900.0,
-    "GUpdateTime": "2026-08-08T08:19:51",
+    "GSalePrice": 4100.0,
+    "GUpdateTime": "2026-12-12T09:20:05",
     "Foto": ""
   },
   {
     "GBarcode": "105",
     "GNameX": "PHILIP MORRIS CAPS 10X10U",
     "GNameC": "",
-    "GSalePrice": 35500.0,
-    "GUpdateTime": "2026-08-08T08:20:02",
+    "GSalePrice": 37700.0,
+    "GUpdateTime": "2026-12-12T09:20:15",
     "Foto": ""
   },
   {
     "GBarcode": "77940735",
     "GNameX": "PHILIP MORRIS CAPS 20",
     "GNameC": "",
-    "GSalePrice": 6400.0,
-    "GUpdateTime": "2026-08-08T08:20:17",
+    "GSalePrice": 6800.0,
+    "GUpdateTime": "2026-12-12T09:20:35",
     "Foto": ""
   },
   {
     "GBarcode": "104",
     "GNameX": "PHILIP MORRIS CAPS/TROP. 10X20U",
     "GNameC": "",
-    "GSalePrice": 59000.0,
-    "GUpdateTime": "2026-08-08T08:21:00",
+    "GSalePrice": 62700.0,
+    "GUpdateTime": "2026-12-12T09:20:51",
     "Foto": ""
   },
   {
     "GBarcode": "77912879",
     "GNameX": "PHILIP MORRIS COMUN KS 20",
     "GNameC": "",
-    "GSalePrice": 5950.0,
-    "GUpdateTime": "2026-08-08T08:21:21",
+    "GSalePrice": 6400.0,
+    "GUpdateTime": "2026-12-12T09:24:12",
     "Foto": ""
   },
   {
     "GBarcode": "102",
     "GNameX": "PHILIP MORRIS KS 10X20U",
     "GNameC": "",
-    "GSalePrice": 54900.0,
-    "GUpdateTime": "2026-08-08T08:21:33",
+    "GSalePrice": 58500.0,
+    "GUpdateTime": "2026-12-12T09:24:26",
     "Foto": ""
   },
   {
     "GBarcode": "153",
     "GNameX": "PHILIP MORRIS RED SELECT 10X20UN",
     "GNameC": "",
-    "GSalePrice": 23500.0,
-    "GUpdateTime": "2026-08-08T08:22:04",
+    "GSalePrice": 26100.0,
+    "GUpdateTime": "2026-12-12T09:15:42",
     "Foto": ""
   },
   {
     "GBarcode": "77975010",
     "GNameX": "PHILIP MORRIS TROPICAL CAPS 20U",
     "GNameC": "",
-    "GSalePrice": 6400.0,
-    "GUpdateTime": "2026-08-08T08:22:36",
+    "GSalePrice": 6800.0,
+    "GUpdateTime": "2026-12-12T09:24:42",
     "Foto": ""
   },
   {
@@ -17509,6 +17517,22 @@
     "GNameC": "",
     "GSalePrice": 1130.0,
     "GUpdateTime": "2026-01-19T11:56:11",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790036567440",
+    "GNameX": "PURE TOMATE DE LA HUERTA 530G",
+    "GNameC": "",
+    "GSalePrice": 750.0,
+    "GUpdateTime": "2026-12-12T12:34:40",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790036129020",
+    "GNameX": "PURE TOMATE LA HUERTA 205G",
+    "GNameC": "",
+    "GSalePrice": 350.0,
+    "GUpdateTime": "2026-12-12T12:34:35",
     "Foto": ""
   },
   {
