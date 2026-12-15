@@ -436,7 +436,7 @@
     "GNameX": "AGUA SABORIZADA AQUARIUS 6X1.5L",
     "GNameC": "SABORIZADO",
     "GSalePrice": 14900.0,
-    "GUpdateTime": "2026-12-08T17:22:26",
+    "GUpdateTime": "2026-12-14T11:58:16",
     "Foto": ""
   },
   {
@@ -452,7 +452,7 @@
     "GNameX": "AGUA SABORIZADO AQUARIUS 6X2.25L",
     "GNameC": "SABORIZADO",
     "GSalePrice": 18600.0,
-    "GUpdateTime": "2026-12-08T17:22:21",
+    "GUpdateTime": "2026-12-14T11:58:39",
     "Foto": ""
   },
   {
@@ -2308,7 +2308,7 @@
     "GNameX": "AZUCAR CAMPO BLANCO 10X1KG",
     "GNameC": "",
     "GSalePrice": 9900.0,
-    "GUpdateTime": "2026-10-04T10:29:45",
+    "GUpdateTime": "2026-12-14T11:55:32",
     "Foto": ""
   },
   {
@@ -3036,7 +3036,7 @@
     "GNameX": "BOTELLON VINAS DE ALVEAR 6X1125ML",
     "GNameC": "VINO",
     "GSalePrice": 12400.0,
-    "GUpdateTime": "2026-12-02T11:31:38",
+    "GUpdateTime": "2026-12-14T11:55:08",
     "Foto": ""
   },
   {
@@ -4259,8 +4259,8 @@
     "GBarcode": "9312009",
     "GNameX": "CERVEZA HEINEKEN 12X1L RET.",
     "GNameC": "CERVEZA",
-    "GSalePrice": 51000.0,
-    "GUpdateTime": "2026-12-02T12:54:00",
+    "GSalePrice": 53000.0,
+    "GUpdateTime": "2026-12-14T09:34:13",
     "Foto": ""
   },
   {
@@ -4372,7 +4372,7 @@
     "GNameX": "CERVEZA IMPERIAL GOLDEN LATON 24X710ML",
     "GNameC": "CERVEZA",
     "GSalePrice": 65000.0,
-    "GUpdateTime": "2026-12-02T13:31:07",
+    "GUpdateTime": "2026-12-14T08:24:47",
     "Foto": ""
   },
   {
@@ -4523,8 +4523,8 @@
     "GBarcode": "9312004",
     "GNameX": "CERVEZA MILLER 12X1L RET.",
     "GNameC": "CERVEZA",
-    "GSalePrice": 40000.0,
-    "GUpdateTime": "2026-09-01T12:04:54",
+    "GSalePrice": 41000.0,
+    "GUpdateTime": "2026-12-14T08:23:30",
     "Foto": ""
   },
   {
@@ -8884,7 +8884,7 @@
     "GNameX": "GASEOSA COCA COLA VIDRIO 12X1L",
     "GNameC": "",
     "GSalePrice": 26600.0,
-    "GUpdateTime": "2026-12-08T17:22:54",
+    "GUpdateTime": "2026-12-14T11:56:14",
     "Foto": ""
   },
   {
@@ -8900,7 +8900,7 @@
     "GNameX": "GASEOSA COCA ORIG. 6X3L",
     "GNameC": "GASEOSA",
     "GSalePrice": 31000.0,
-    "GUpdateTime": "2026-12-08T17:17:38",
+    "GUpdateTime": "2026-12-14T11:57:35",
     "Foto": ""
   },
   {
@@ -10875,8 +10875,8 @@
     "GBarcode": "82184090466",
     "GNameX": "JACK DANIELS WHISKEY 750ML",
     "GNameC": "",
-    "GSalePrice": 33000.0,
-    "GUpdateTime": "2026-06-22T12:23:29",
+    "GSalePrice": 36000.0,
+    "GUpdateTime": "2026-12-14T10:43:13",
     "Foto": ""
   },
   {
@@ -10900,7 +10900,7 @@
     "GNameX": "JOHNNIE WALKER RED LABEL 1L",
     "GNameC": "",
     "GSalePrice": 30000.0,
-    "GUpdateTime": "2026-07-08T15:30:17",
+    "GUpdateTime": "2026-12-14T10:44:30",
     "Foto": ""
   },
   {
@@ -11195,8 +11195,8 @@
     "GBarcode": "9311046",
     "GNameX": "JUGO PINDAPOY NARANJA 8X1L",
     "GNameC": "",
-    "GSalePrice": 8000.0,
-    "GUpdateTime": "2026-10-06T11:20:00",
+    "GSalePrice": 11500.0,
+    "GUpdateTime": "2026-12-14T10:39:59",
     "Foto": ""
   },
   {
@@ -16851,8 +16851,8 @@
     "GBarcode": "7798113301772",
     "GNameX": "PINDAPOY NARANJA 1L",
     "GNameC": "",
-    "GSalePrice": 1200.0,
-    "GUpdateTime": "2026-10-06T11:20:18",
+    "GSalePrice": 1600.0,
+    "GUpdateTime": "2026-12-14T10:40:20",
     "Foto": ""
   },
   {
@@ -22603,16 +22603,16 @@
     "GBarcode": "82184004364",
     "GNameX": "WHISKEY JACK DANIELS APPLE 1LT",
     "GNameC": "",
-    "GSalePrice": 42000.0,
-    "GUpdateTime": "2026-07-21T16:46:19",
+    "GSalePrice": 48000.0,
+    "GUpdateTime": "2026-12-14T10:24:29",
     "Foto": ""
   },
   {
     "GBarcode": "82184000328",
     "GNameX": "WHISKEY JACK DANIELS HONEY 1LT",
     "GNameC": "",
-    "GSalePrice": 42000.0,
-    "GUpdateTime": "2026-07-21T16:46:28",
+    "GSalePrice": 46000.0,
+    "GUpdateTime": "2026-12-14T10:24:48",
     "Foto": ""
   },
   {
@@ -22812,7 +22812,7 @@
     "GNameX": "YERBA AMANDA 10X500G",
     "GNameC": "",
     "GSalePrice": 14800.0,
-    "GUpdateTime": "2026-11-21T11:42:19",
+    "GUpdateTime": "2026-12-14T11:54:48",
     "Foto": ""
   },
   {
