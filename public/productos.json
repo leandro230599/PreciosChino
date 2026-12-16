@@ -4275,8 +4275,8 @@
     "GBarcode": "9312024",
     "GNameX": "CERVEZA HEINEKEN LATA 24X473ML",
     "GNameC": "CERVEZA",
-    "GSalePrice": 55000.0,
-    "GUpdateTime": "2026-08-14T12:35:24",
+    "GSalePrice": 56000.0,
+    "GUpdateTime": "2026-12-14T16:42:11",
     "Foto": ""
   },
   {
@@ -4284,7 +4284,7 @@
     "GNameX": "CERVEZA HEINEKEN LATA 6X473ML",
     "GNameC": "",
     "GSalePrice": 15500.0,
-    "GUpdateTime": "2026-08-08T09:30:24",
+    "GUpdateTime": "2026-12-14T16:42:29",
     "Foto": ""
   },
   {
@@ -4803,8 +4803,8 @@
     "GBarcode": "9312017",
     "GNameX": "CERVEZA SCHNEIDER 24X473ML",
     "GNameC": "CERVEZA",
-    "GSalePrice": 35000.0,
-    "GUpdateTime": "2026-07-13T11:42:50",
+    "GSalePrice": 35500.0,
+    "GUpdateTime": "2026-12-14T16:40:57",
     "Foto": ""
   },
   {
@@ -4820,7 +4820,7 @@
     "GNameX": "CERVEZA SCHNEIDER 6X473ML",
     "GNameC": "",
     "GSalePrice": 10000.0,
-    "GUpdateTime": "2026-07-11T09:26:21",
+    "GUpdateTime": "2026-12-14T16:41:26",
     "Foto": ""
   },
   {
@@ -19176,6 +19176,14 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7790036976334",
+    "GNameX": "SI LIGHT EDUL. STEVIA 600ML",
+    "GNameC": "",
+    "GSalePrice": 2300.0,
+    "GUpdateTime": "2026-12-14T14:58:54",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7790036976327",
     "GNameX": "SI LIGHT STEVIA 500ML",
     "GNameC": "",
@@ -21091,8 +21099,8 @@
     "GBarcode": "7790036044323",
     "GNameX": "V.VINO UVITA BLANCO 1L",
     "GNameC": "",
-    "GSalePrice": 1800.0,
-    "GUpdateTime": "2026-09-01T11:01:20",
+    "GSalePrice": 1300.0,
+    "GUpdateTime": "2026-12-15T12:30:02",
     "Foto": ""
   },
   {
