@@ -2,12 +2,14 @@ import { useState } from 'react'
 import {
   DEFAULT_PHOTO_URL,
   formatPrice,
+  formatPriceParts,
   getCategoryTone,
   getDisplayCategory,
+  getHighlightSegments,
   resolvePhotoSrc,
 } from '../utils/products'
 
-export default function ProductCard({ product }) {
+export default function ProductCard({ product, searchQuery = '', viewMode = 'grid' }) {
   const initialSrc = resolvePhotoSrc(product.Foto)
   const [failedSrc, setFailedSrc] = useState(null)
 
@@ -16,6 +18,8 @@ export default function ProductCard({ product }) {
   const displayName = product.GNameX?.trim() || 'Producto sin nombre'
   const displayCategory = getDisplayCategory(product.GNameC)
   const tone = getCategoryTone(product.GNameC)
+  const priceParts = formatPriceParts(product.GSalePrice)
+  const nameSegments = getHighlightSegments(displayName, searchQuery)
 
   const handleImageError = () => {
     if (imgSrc !== DEFAULT_PHOTO_URL) {
@@ -24,7 +28,7 @@ export default function ProductCard({ product }) {
   }
 
   return (
-    <article className="product-card">
+    <article className={`product-card tone-${tone} view-${viewMode}`}>
       <div className={`product-media ${isPlaceholder ? 'is-placeholder' : ''}`}>
         <img
           src={imgSrc}
@@ -33,18 +37,44 @@ export default function ProductCard({ product }) {
           decoding="async"
           onError={handleImageError}
         />
+        {viewMode === 'grid' && (
+          <span className={`category-badge overlay-badge tone-${tone}`}>
+            <span className="badge-dot" aria-hidden="true" />
+            {displayCategory}
+          </span>
+        )}
       </div>
 
       <div className="product-body">
-        <span className={`category-badge tone-${tone}`}>{displayCategory}</span>
+        {viewMode === 'list' && (
+          <span className={`category-badge tone-${tone}`}>
+            <span className="badge-dot" aria-hidden="true" />
+            {displayCategory}
+          </span>
+        )}
 
         <h2 className="product-name" title={displayName}>
-          {displayName}
+          {nameSegments.map((seg, idx) =>
+            seg.highlight ? (
+              <mark key={idx} className="match-highlight">
+                {seg.text}
+              </mark>
+            ) : (
+              <span key={idx}>{seg.text}</span>
+            ),
+          )}
         </h2>
 
         <div className="product-footer">
           <span className="price-label">Precio</span>
-          <p className="product-price">{formatPrice(product.GSalePrice)}</p>
+          <p className="product-price" aria-label={`Precio ${formatPrice(product.GSalePrice)}`}>
+            <span className="price-symbol">
+              {priceParts.sign}
+              {priceParts.symbol}
+            </span>
+            <span className="price-integer">{priceParts.integer}</span>
+            <span className="price-fraction">,{priceParts.fraction}</span>
+          </p>
         </div>
       </div>
     </article>

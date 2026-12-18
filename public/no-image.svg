@@ -1,18 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label="Foto no disponible">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Foto no disponible">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#f1f5f9"/>
-      <stop offset="100%" stop-color="#e2e8f0"/>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8f7f4"/>
+      <stop offset="100%" stop-color="#eceae4"/>
     </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#d6d3cb" opacity="0.55"/>
+    </pattern>
   </defs>
-  <rect width="400" height="320" fill="url(#bg)"/>
-  <g transform="translate(200, 134)" fill="none" stroke="#94a3b8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="-44" y="-32" width="88" height="64" rx="10" fill="#f8fafc"/>
-    <circle cx="-16" cy="-10" r="8"/>
-    <path d="M-38 24 L-10 -2 L10 14 L22 4 L38 24"/>
-    <line x1="-50" y1="-38" x2="50" y2="38" stroke="#64748b" stroke-width="4.5"/>
+  <rect width="400" height="300" fill="url(#cardBg)"/>
+  <rect width="400" height="300" fill="url(#dots)"/>
+  <circle cx="200" cy="126" r="54" fill="#ffffff" opacity="0.85"/>
+  <g transform="translate(200, 126)" fill="none" stroke="#94a3b8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-26" y="-19" width="52" height="38" rx="7" fill="#f8fafc"/>
+    <circle cx="-10" cy="-6" r="4.5" fill="#cbd5e1" stroke="none"/>
+    <path d="M-22 14 L-6 -1 L6 9 L14 2 L22 14"/>
+    <line x1="-29" y1="-22" x2="29" y2="22" stroke="#64748b" stroke-width="3.4"/>
   </g>
-  <text x="200" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="600" fill="#475569">
+  <text x="200" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="600" letter-spacing="0.02em" fill="#64748b">
     Foto no disponible
   </text>
 </svg>
