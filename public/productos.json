@@ -2840,11 +2840,35 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7798005660055",
+    "GNameX": "BOLSA CONSORCIO MI FAMILIA 60X90",
+    "GNameC": "",
+    "GSalePrice": 2200.0,
+    "GUpdateTime": "2026-12-17T12:10:19",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7791101002019",
+    "GNameX": "BOLSA CONSORSIO 80X110 1UN.",
+    "GNameC": "",
+    "GSalePrice": 4200.0,
+    "GUpdateTime": "2026-12-17T12:11:13",
+    "Foto": ""
+  },
+  {
     "GBarcode": "369",
     "GNameX": "BOLSA NEGRA 1UN",
     "GNameC": "",
     "GSalePrice": 100.0,
     "GUpdateTime": "2026-09-05T12:33:17",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7798005660017",
+    "GNameX": "BOLSA RESIDUOS CG 45X60 10UN",
+    "GNameC": "",
+    "GSalePrice": 850.0,
+    "GUpdateTime": "2026-12-17T12:09:51",
     "Foto": ""
   },
   {
@@ -4996,7 +5020,7 @@
     "GNameX": "CH. FEDERICO ALVEAR EX.DULCE 6X750ML",
     "GNameC": "ESPUMANTE",
     "GSalePrice": 22000.0,
-    "GUpdateTime": "2026-12-02T12:42:49",
+    "GUpdateTime": "2026-12-17T10:04:52",
     "Foto": ""
   },
   {
@@ -7587,8 +7611,8 @@
     "GBarcode": "9314017",
     "GNameX": "FERNET 1882 6X750ML",
     "GNameC": "BAR",
-    "GSalePrice": 41000.0,
-    "GUpdateTime": "2026-11-26T08:45:20",
+    "GSalePrice": 45000.0,
+    "GUpdateTime": "2026-12-17T09:44:55",
     "Foto": ""
   },
   {
@@ -8563,8 +8587,8 @@
     "GBarcode": "9314015",
     "GNameX": "GANCIA AMERICANO 12X950ML",
     "GNameC": "BAR",
-    "GSalePrice": 82800.0,
-    "GUpdateTime": "2026-12-10T14:47:04",
+    "GSalePrice": 85000.0,
+    "GUpdateTime": "2026-12-17T09:44:11",
     "Foto": ""
   },
   {
@@ -12139,8 +12163,8 @@
     "GBarcode": "1028",
     "GNameX": "LECHE LS ZERO LACTOSA BOTELLA 6X1L",
     "GNameC": "",
-    "GSalePrice": 14000.0,
-    "GUpdateTime": "2026-09-03T10:14:53",
+    "GSalePrice": 14200.0,
+    "GUpdateTime": "2026-12-17T10:04:26",
     "Foto": ""
   },
   {
