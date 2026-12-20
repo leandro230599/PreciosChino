@@ -3000,6 +3000,14 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7792360092308",
+    "GNameX": "BONAFIDE GARRAPINADAS 80G",
+    "GNameC": "",
+    "GSalePrice": 850.0,
+    "GUpdateTime": "2026-12-19T12:37:24",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7798061890533",
     "GNameX": "BOOB ESPONJA BANO MANOPLA 1U",
     "GNameC": "",
@@ -4155,8 +4163,8 @@
     "GBarcode": "9312015",
     "GNameX": "CERVEZA BUDWEISER LATA 24X473ML",
     "GNameC": "CERVEZA",
-    "GSalePrice": 41000.0,
-    "GUpdateTime": "2026-11-21T10:21:36",
+    "GSalePrice": 42000.0,
+    "GUpdateTime": "2026-12-19T12:53:09",
     "Foto": ""
   },
   {
@@ -4723,8 +4731,8 @@
     "GBarcode": "9312040",
     "GNameX": "CERVEZA QUILMES CLASICA LATA 24X473ML",
     "GNameC": "CERVEZA",
-    "GSalePrice": 36000.0,
-    "GUpdateTime": "2026-09-01T11:44:41",
+    "GSalePrice": 40000.0,
+    "GUpdateTime": "2026-12-19T11:06:39",
     "Foto": ""
   },
   {
@@ -6435,8 +6443,8 @@
     "GBarcode": "149",
     "GNameX": "DOLCHESTER 10X20U",
     "GNameC": "",
-    "GSalePrice": 14600.0,
-    "GUpdateTime": "2026-04-13T15:16:37",
+    "GSalePrice": 14800.0,
+    "GUpdateTime": "2026-12-18T15:53:08",
     "Foto": ""
   },
   {
@@ -6747,40 +6755,40 @@
     "GBarcode": "7794450090492",
     "GNameX": "DV CATENA CABERNET MALBEC 750ML",
     "GNameC": "",
-    "GSalePrice": 11000.0,
-    "GUpdateTime": "2026-08-25T12:52:41",
+    "GSalePrice": 13500.0,
+    "GUpdateTime": "2026-12-19T10:48:59",
     "Foto": ""
   },
   {
     "GBarcode": "7794450090553",
     "GNameX": "DV CATENA CARDONNAY 750ML",
     "GNameC": "",
-    "GSalePrice": 12500.0,
-    "GUpdateTime": "2026-08-25T14:12:29",
+    "GSalePrice": 13500.0,
+    "GUpdateTime": "2026-12-19T10:48:47",
     "Foto": ""
   },
   {
     "GBarcode": "7794450001696",
-    "GNameX": "DV CATENA PINOT NOIR X750ML",
+    "GNameX": "DV CATENA PINOT NOIR 750ML",
     "GNameC": "",
-    "GSalePrice": 12500.0,
-    "GUpdateTime": "2026-08-25T13:30:59",
+    "GSalePrice": 13500.0,
+    "GUpdateTime": "2026-12-19T10:55:45",
     "Foto": ""
   },
   {
     "GBarcode": "7794450090515",
     "GNameX": "DV CATENA SYRAH SYRAH 750ML",
     "GNameC": "",
-    "GSalePrice": 12500.0,
-    "GUpdateTime": "2026-08-25T13:25:09",
+    "GSalePrice": 13500.0,
+    "GUpdateTime": "2026-12-19T10:48:28",
     "Foto": ""
   },
   {
     "GBarcode": "7794450090096",
     "GNameX": "DV. CATENA MALBEC MALBEC 750ML",
     "GNameC": "",
-    "GSalePrice": 15000.0,
-    "GUpdateTime": "2026-08-25T13:38:51",
+    "GSalePrice": 16500.0,
+    "GUpdateTime": "2026-12-19T10:47:58",
     "Foto": ""
   },
   {
@@ -8611,8 +8619,8 @@
     "GBarcode": "9314015",
     "GNameX": "GANCIA AMERICANO 12X950ML",
     "GNameC": "BAR",
-    "GSalePrice": 85000.0,
-    "GUpdateTime": "2026-12-17T15:46:50",
+    "GSalePrice": 82800.0,
+    "GUpdateTime": "2026-12-18T13:34:38",
     "Foto": ""
   },
   {
@@ -9768,6 +9776,14 @@
     "Foto": ""
   },
   {
+    "GBarcode": "151",
+    "GNameX": "GOLDEN KING EXCLUSIVO 10X20UN",
+    "GNameC": "",
+    "GSalePrice": 10500.0,
+    "GUpdateTime": "2026-12-18T15:46:30",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7790580137489",
     "GNameX": "GOMITA MOGUL EXTREME VARIOS 10X50G",
     "GNameC": "",
@@ -10275,8 +10291,8 @@
     "GBarcode": "9317032",
     "GNameX": "HELLMAN'S MAYONESA 24X237G",
     "GNameC": "",
-    "GSalePrice": 28500.0,
-    "GUpdateTime": "2026-08-17T09:39:54",
+    "GSalePrice": 31000.0,
+    "GUpdateTime": "2026-12-19T11:01:46",
     "Foto": ""
   },
   {
@@ -10925,6 +10941,46 @@
     "GNameC": "",
     "GSalePrice": 980.0,
     "GUpdateTime": "2026-05-21T12:48:37",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790990004074",
+    "GNameX": "JABON T.PLUSBELLE COCO Y VAINILLA 120G",
+    "GNameC": "",
+    "GSalePrice": 1350.0,
+    "GUpdateTime": "2026-12-19T11:18:21",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790990004098",
+    "GNameX": "JABON T.PLUSBELLE FLORES ROSAS 120G",
+    "GNameC": "",
+    "GSalePrice": 1350.0,
+    "GUpdateTime": "2026-12-19T11:17:16",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790990000830",
+    "GNameX": "JABON T.PLUSBELLE FRESCURA 120G",
+    "GNameC": "",
+    "GSalePrice": 1350.0,
+    "GUpdateTime": "2026-12-19T11:16:35",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790990004111",
+    "GNameX": "JABON T.PLUSBELLE JAZMIN INTENSO 120G",
+    "GNameC": "",
+    "GSalePrice": 1350.0,
+    "GUpdateTime": "2026-12-19T12:09:19",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790990004135",
+    "GNameX": "JABON T.PLUSBELLE LAVANDA 120G",
+    "GNameC": "",
+    "GSalePrice": 1350.0,
+    "GUpdateTime": "2026-12-19T11:22:42",
     "Foto": ""
   },
   {
@@ -14104,19 +14160,19 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7622201812652",
+    "GNameX": "MANTECOL 111G",
+    "GNameC": "",
+    "GSalePrice": 2800.0,
+    "GUpdateTime": "2026-12-19T11:41:01",
+    "Foto": ""
+  },
+  {
     "GBarcode": "17622201812642",
     "GNameX": "MANTECOL 40X111G",
     "GNameC": "",
     "GSalePrice": 86500.0,
     "GUpdateTime": "2026-11-05T11:45:29",
-    "Foto": ""
-  },
-  {
-    "GBarcode": "7622201812652",
-    "GNameX": "MANTECOL CLASICO 5X111G",
-    "GNameC": "",
-    "GSalePrice": 11500.0,
-    "GUpdateTime": "2026-11-05T11:53:18",
     "Foto": ""
   },
   {
@@ -14364,7 +14420,7 @@
     "GNameX": "MASTERS 10X20U",
     "GNameC": "",
     "GSalePrice": 14200.0,
-    "GUpdateTime": "2026-12-18T08:37:20",
+    "GUpdateTime": "2026-12-18T15:54:39",
     "Foto": ""
   },
   {
@@ -14475,8 +14531,8 @@
     "GBarcode": "7794000006065",
     "GNameX": "MAYONESA HELLMANN'S 237G",
     "GNameC": "",
-    "GSalePrice": 1250.0,
-    "GUpdateTime": "2026-10-24T12:34:12",
+    "GSalePrice": 1500.0,
+    "GUpdateTime": "2026-12-19T11:02:00",
     "Foto": ""
   },
   {
@@ -14484,7 +14540,7 @@
     "GNameX": "MAYONESA HELLMAN'S 20X118G",
     "GNameC": "",
     "GSalePrice": 13000.0,
-    "GUpdateTime": "2026-08-10T10:34:15",
+    "GUpdateTime": "2026-12-19T11:02:32",
     "Foto": ""
   },
   {
@@ -14612,7 +14668,7 @@
     "GNameX": "MELBOURNE KS 20U",
     "GNameC": "",
     "GSalePrice": 1900.0,
-    "GUpdateTime": "2026-12-18T08:40:22",
+    "GUpdateTime": "2026-12-18T15:54:03",
     "Foto": ""
   },
   {
@@ -14620,7 +14676,7 @@
     "GNameX": "MELBOURNE KS 20X10U",
     "GNameC": "",
     "GSalePrice": 15800.0,
-    "GUpdateTime": "2026-12-18T08:39:53",
+    "GUpdateTime": "2026-12-18T15:53:55",
     "Foto": ""
   },
   {
@@ -16555,32 +16611,32 @@
     "GBarcode": "7792180007315",
     "GNameX": "PASEO 5 SEMILLA 300G",
     "GNameC": "",
-    "GSalePrice": 1500.0,
-    "GUpdateTime": "2026-10-03T10:21:19",
+    "GSalePrice": 1600.0,
+    "GUpdateTime": "2026-12-19T11:03:22",
     "Foto": ""
   },
   {
     "GBarcode": "7792180147486",
     "GNameX": "PASEO 8 SEMILLAS 300G",
     "GNameC": "",
-    "GSalePrice": 1500.0,
-    "GUpdateTime": "2026-10-03T10:42:56",
+    "GSalePrice": 1600.0,
+    "GUpdateTime": "2026-12-19T11:03:31",
     "Foto": ""
   },
   {
     "GBarcode": "7792180006448",
     "GNameX": "PASEO CLASICAS 300G",
     "GNameC": "",
-    "GSalePrice": 1200.0,
-    "GUpdateTime": "2026-09-29T13:24:29",
+    "GSalePrice": 1300.0,
+    "GUpdateTime": "2026-12-19T11:04:02",
     "Foto": ""
   },
   {
     "GBarcode": "7792180007346",
     "GNameX": "PASEO MULTICEREAL 300G",
     "GNameC": "",
-    "GSalePrice": 1500.0,
-    "GUpdateTime": "2026-10-03T10:46:17",
+    "GSalePrice": 1600.0,
+    "GUpdateTime": "2026-12-19T11:03:42",
     "Foto": ""
   },
   {
@@ -17516,7 +17572,7 @@
     "GNameX": "PRESTOBARBA GILLETTE AZUL 10UN.",
     "GNameC": "",
     "GSalePrice": 9000.0,
-    "GUpdateTime": "2026-11-05T13:02:23",
+    "GUpdateTime": "2026-12-18T16:04:23",
     "Foto": ""
   },
   {
@@ -18451,96 +18507,96 @@
     "GBarcode": "951108",
     "GNameX": "RUTINI CABERNET FRANC MALBEC 6X750ML",
     "GNameC": "",
-    "GSalePrice": 74500.0,
-    "GUpdateTime": "2026-06-20T11:48:42",
+    "GSalePrice": 79700.0,
+    "GUpdateTime": "2026-12-19T10:54:30",
     "Foto": ""
   },
   {
     "GBarcode": "7790577043595",
     "GNameX": "RUTINI CABERNET FRANC MALBEC 750ML",
     "GNameC": "",
-    "GSalePrice": 13300.0,
-    "GUpdateTime": "2026-06-20T11:50:58",
+    "GSalePrice": 13900.0,
+    "GUpdateTime": "2026-12-19T10:54:06",
     "Foto": ""
   },
   {
     "GBarcode": "9313057",
     "GNameX": "RUTINI CABERNET MALBEC 6X750ML",
     "GNameC": "VINO",
-    "GSalePrice": 74500.0,
-    "GUpdateTime": "2026-06-20T12:01:11",
+    "GSalePrice": 79700.0,
+    "GUpdateTime": "2026-12-19T10:53:48",
     "Foto": ""
   },
   {
     "GBarcode": "7790577001663",
     "GNameX": "RUTINI CABERNET MALBEC 750ML",
     "GNameC": "",
-    "GSalePrice": 13300.0,
-    "GUpdateTime": "2026-06-20T12:05:01",
+    "GSalePrice": 13900.0,
+    "GUpdateTime": "2026-12-19T10:53:27",
     "Foto": ""
   },
   {
     "GBarcode": "951109",
     "GNameX": "RUTINI CABERNET MERLOT 6X750ML",
     "GNameC": "",
-    "GSalePrice": 74500.0,
-    "GUpdateTime": "2026-06-20T11:58:37",
+    "GSalePrice": 79700.0,
+    "GUpdateTime": "2026-12-19T10:52:05",
     "Foto": ""
   },
   {
     "GBarcode": "951107",
     "GNameX": "RUTINI CABERNET SYRAH 6X750ML",
     "GNameC": "",
-    "GSalePrice": 74500.0,
-    "GUpdateTime": "2026-06-20T11:44:52",
+    "GSalePrice": 79700.0,
+    "GUpdateTime": "2026-12-19T10:51:54",
     "Foto": ""
   },
   {
     "GBarcode": "7790577039987",
     "GNameX": "RUTINI CABERNET SYRAH 750ML",
     "GNameC": "",
-    "GSalePrice": 13300.0,
-    "GUpdateTime": "2026-06-20T11:42:35",
+    "GSalePrice": 13900.0,
+    "GUpdateTime": "2026-12-19T10:51:37",
     "Foto": ""
   },
   {
     "GBarcode": "7790577039949",
     "GNameX": "RUTINI CABERNET/MERLOT 750ML",
     "GNameC": "",
-    "GSalePrice": 13300.0,
-    "GUpdateTime": "2026-06-20T11:57:25",
+    "GSalePrice": 13900.0,
+    "GUpdateTime": "2026-12-19T10:51:24",
     "Foto": ""
   },
   {
     "GBarcode": "9313056",
     "GNameX": "RUTINI MALBEC 6X750ML",
     "GNameC": "VINO",
-    "GSalePrice": 140000.0,
-    "GUpdateTime": "2026-06-20T11:53:58",
+    "GSalePrice": 147000.0,
+    "GUpdateTime": "2026-12-19T10:50:33",
     "Foto": ""
   },
   {
     "GBarcode": "7790577001151",
     "GNameX": "RUTINI MALBEC 750ML",
     "GNameC": "",
-    "GSalePrice": 24800.0,
-    "GUpdateTime": "2026-06-20T11:50:47",
+    "GSalePrice": 26000.0,
+    "GUpdateTime": "2026-12-19T10:50:54",
     "Foto": ""
   },
   {
     "GBarcode": "7790577001700",
     "GNameX": "RUTINI SAUVIGNON BLANC 750ML",
     "GNameC": "",
-    "GSalePrice": 23000.0,
-    "GUpdateTime": "2026-05-30T09:48:29",
+    "GSalePrice": 24000.0,
+    "GUpdateTime": "2026-12-19T10:55:15",
     "Foto": ""
   },
   {
     "GBarcode": "9313055",
     "GNameX": "RUTINI SAUVIGNON BLANCO  6X750ML",
     "GNameC": "VINO",
-    "GSalePrice": 74500.0,
-    "GUpdateTime": "2026-06-20T12:01:18",
+    "GSalePrice": 79700.0,
+    "GUpdateTime": "2026-12-19T10:49:52",
     "Foto": ""
   },
   {
@@ -20384,11 +20440,19 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7794626013430",
+    "GNameX": "TOALLA LINA NOCTURNA C/ALA 8UN.",
+    "GNameC": "",
+    "GSalePrice": 2400.0,
+    "GUpdateTime": "2026-12-19T12:07:30",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7794626010330",
     "GNameX": "TOALLA LINA NORMALC/ALA 8UN",
     "GNameC": "",
-    "GSalePrice": 1080.0,
-    "GUpdateTime": "2026-04-14T15:34:33",
+    "GSalePrice": 1200.0,
+    "GUpdateTime": "2026-12-19T12:07:06",
     "Foto": ""
   },
   {
@@ -21667,40 +21731,40 @@
     "GBarcode": "17794450090499",
     "GNameX": "VINO DV CATENA CABERNET MALBEC 6X750ML",
     "GNameC": "VINO",
-    "GSalePrice": 66000.0,
-    "GUpdateTime": "2026-09-01T14:39:44",
+    "GSalePrice": 77000.0,
+    "GUpdateTime": "2026-12-19T10:47:36",
     "Foto": ""
   },
   {
     "GBarcode": "17794450090550",
     "GNameX": "VINO DV CATENA CHARDONNAY 6X750ML",
     "GNameC": "",
-    "GSalePrice": 74000.0,
-    "GUpdateTime": "2026-08-25T14:13:33",
+    "GSalePrice": 77000.0,
+    "GUpdateTime": "2026-12-19T10:47:25",
     "Foto": ""
   },
   {
     "GBarcode": "17794450090093",
     "GNameX": "VINO DV CATENA MALBEC MALBEC 6X750ML",
     "GNameC": "",
-    "GSalePrice": 90000.0,
-    "GUpdateTime": "2026-08-27T16:44:07",
+    "GSalePrice": 95000.0,
+    "GUpdateTime": "2026-12-19T10:47:06",
     "Foto": ""
   },
   {
     "GBarcode": "17794450001693",
     "GNameX": "VINO DV CATENA PINOT PINOT 6X750ML",
     "GNameC": "",
-    "GSalePrice": 74000.0,
-    "GUpdateTime": "2026-08-25T13:39:47",
+    "GSalePrice": 77000.0,
+    "GUpdateTime": "2026-12-19T10:46:49",
     "Foto": ""
   },
   {
     "GBarcode": "17794450090512",
     "GNameX": "VINO DV CATENA SYRAH SYRAH 6X750ML",
     "GNameC": "",
-    "GSalePrice": 74000.0,
-    "GUpdateTime": "2026-08-25T13:22:45",
+    "GSalePrice": 77000.0,
+    "GUpdateTime": "2026-12-19T10:46:39",
     "Foto": ""
   },
   {
