@@ -3,16 +3,8 @@
     "GBarcode": "7791813444411",
     "GNameX": "7UP 1.5L",
     "GNameC": "",
-    "GSalePrice": 2600.0,
-    "GUpdateTime": "2026-10-21T11:46:26",
-    "Foto": ""
-  },
-  {
-    "GBarcode": "7791813444381",
-    "GNameX": "7UP 500ML",
-    "GNameC": "",
-    "GSalePrice": 1150.0,
-    "GUpdateTime": "2026-05-27T12:10:19",
+    "GSalePrice": 2800.0,
+    "GUpdateTime": "2026-12-20T20:20:08",
     "Foto": ""
   },
   {
@@ -21,6 +13,14 @@
     "GNameC": "",
     "GSalePrice": 2800.0,
     "GUpdateTime": "2026-07-28T09:41:48",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7791813444381",
+    "GNameX": "7UP/PEPSI 500ML",
+    "GNameC": "",
+    "GSalePrice": 1400.0,
+    "GUpdateTime": "2026-12-20T20:16:47",
     "Foto": ""
   },
   {
@@ -5563,8 +5563,8 @@
     "GBarcode": "7791290795587",
     "GNameX": "CIF EXPERT ANTIGRASA DP 450ML",
     "GNameC": "",
-    "GSalePrice": 1900.0,
-    "GUpdateTime": "2026-11-25T11:38:40",
+    "GSalePrice": 2300.0,
+    "GUpdateTime": "2026-12-20T21:35:04",
     "Foto": ""
   },
   {
@@ -6307,16 +6307,16 @@
     "GBarcode": "7791290794108",
     "GNameX": "DETERG.CIF BIOACTIVE LIMA 300ML",
     "GNameC": "",
-    "GSalePrice": 1550.0,
-    "GUpdateTime": "2026-10-02T15:11:30",
+    "GSalePrice": 1900.0,
+    "GUpdateTime": "2026-12-20T21:40:15",
     "Foto": ""
   },
   {
     "GBarcode": "7791290794054",
     "GNameX": "DETERG.CIF BIOACTIVE LIMON 300ML",
     "GNameC": "",
-    "GSalePrice": 1550.0,
-    "GUpdateTime": "2026-10-02T15:11:41",
+    "GSalePrice": 1900.0,
+    "GUpdateTime": "2026-12-20T21:40:25",
     "Foto": ""
   },
   {
@@ -6347,8 +6347,16 @@
     "GBarcode": "7790990003022",
     "GNameX": "DETERG.MAGISTRAL LIMON 300ML",
     "GNameC": "",
-    "GSalePrice": 2100.0,
-    "GUpdateTime": "2026-10-16T11:48:31",
+    "GSalePrice": 3100.0,
+    "GUpdateTime": "2026-12-20T21:27:22",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790990003039",
+    "GNameX": "DETERG.MAGISTRAL LIMON 500ML",
+    "GNameC": "",
+    "GSalePrice": 5200.0,
+    "GUpdateTime": "2026-12-20T21:27:37",
     "Foto": ""
   },
   {
@@ -6429,6 +6437,14 @@
     "GNameC": "",
     "GSalePrice": 1200.0,
     "GUpdateTime": "2026-07-11T11:14:37",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7791290796706",
+    "GNameX": "DETERGENTE CIF ACTIVEGEL ORIGINAL 500ML",
+    "GNameC": "",
+    "GSalePrice": 4500.0,
+    "GUpdateTime": "2026-12-20T21:33:13",
     "Foto": ""
   },
   {
@@ -7187,8 +7203,8 @@
     "GBarcode": "1332",
     "GNameX": "ENERG. GATORADE 6X1.25L",
     "GNameC": "SABORIZADO",
-    "GSalePrice": 11800.0,
-    "GUpdateTime": "2026-07-21T12:50:27",
+    "GSalePrice": 14500.0,
+    "GUpdateTime": "2026-12-20T20:14:25",
     "Foto": ""
   },
   {
@@ -7203,8 +7219,8 @@
     "GBarcode": "9311035",
     "GNameX": "ENERG. GATORADE 6X750ML",
     "GNameC": "ENERGIZANTE",
-    "GSalePrice": 9100.0,
-    "GUpdateTime": "2026-06-27T11:51:17",
+    "GSalePrice": 10500.0,
+    "GUpdateTime": "2026-12-20T20:13:43",
     "Foto": ""
   },
   {
@@ -7235,16 +7251,16 @@
     "GBarcode": "9311048",
     "GNameX": "ENERG. SPEED 24X250ML",
     "GNameC": "ENERGIZANTE",
-    "GSalePrice": 29700.0,
-    "GUpdateTime": "2026-12-18T12:46:52",
+    "GSalePrice": 30600.0,
+    "GUpdateTime": "2026-12-21T11:16:24",
     "Foto": ""
   },
   {
     "GBarcode": "9311049",
     "GNameX": "ENERG.SPEED XL 12X473ML",
     "GNameC": "ENERGIZANTE",
-    "GSalePrice": 25000.0,
-    "GUpdateTime": "2026-12-18T12:48:04",
+    "GSalePrice": 26000.0,
+    "GUpdateTime": "2026-12-21T11:17:21",
     "Foto": ""
   },
   {
@@ -8883,32 +8899,32 @@
     "GBarcode": "9511070",
     "GNameX": "GASEOSA 7UP 6X1.5L",
     "GNameC": "",
-    "GSalePrice": 14800.0,
-    "GUpdateTime": "2026-11-18T10:07:36",
+    "GSalePrice": 15000.0,
+    "GUpdateTime": "2026-12-20T20:28:14",
     "Foto": ""
   },
   {
     "GBarcode": "7791813420828",
     "GNameX": "GASEOSA 7UP 6X500ML",
     "GNameC": "",
-    "GSalePrice": 7200.0,
-    "GUpdateTime": "2026-11-18T10:09:42",
+    "GSalePrice": 7500.0,
+    "GUpdateTime": "2026-12-20T20:15:10",
     "Foto": ""
   },
   {
     "GBarcode": "9311024",
     "GNameX": "GASEOSA 7UP 8X2L",
     "GNameC": "GASEOSA",
-    "GSalePrice": 21500.0,
-    "GUpdateTime": "2026-11-09T12:57:35",
+    "GSalePrice": 22500.0,
+    "GUpdateTime": "2026-12-20T20:27:09",
     "Foto": ""
   },
   {
     "GBarcode": "9311029",
     "GNameX": "GASEOSA 7UP FREE 8X2,25L",
     "GNameC": "",
-    "GSalePrice": 17000.0,
-    "GUpdateTime": "2026-11-21T13:51:07",
+    "GSalePrice": 20000.0,
+    "GUpdateTime": "2026-12-20T20:27:52",
     "Foto": ""
   },
   {
@@ -9131,24 +9147,16 @@
     "GBarcode": "9311064",
     "GNameX": "GASEOSA PASO DE TOROS POMELO 6X1.5L",
     "GNameC": "GASEOSA",
-    "GSalePrice": 14800.0,
-    "GUpdateTime": "2026-11-18T10:08:53",
-    "Foto": ""
-  },
-  {
-    "GBarcode": "9311020",
-    "GNameX": "GASEOSA PASO DEL TODO POMELO 6X500ML",
-    "GNameC": "",
-    "GSalePrice": 7200.0,
-    "GUpdateTime": "2026-11-18T10:11:45",
+    "GSalePrice": 15000.0,
+    "GUpdateTime": "2026-12-20T20:28:35",
     "Foto": ""
   },
   {
     "GBarcode": "9311014",
     "GNameX": "GASEOSA PASO DEL TOROS TONICA 6X1.5L",
     "GNameC": "",
-    "GSalePrice": 14800.0,
-    "GUpdateTime": "2026-11-18T10:09:04",
+    "GSalePrice": 15000.0,
+    "GUpdateTime": "2026-12-20T20:28:47",
     "Foto": ""
   },
   {
@@ -9163,8 +9171,8 @@
     "GBarcode": "7791813888413",
     "GNameX": "GASEOSA PEPSI 1.5L",
     "GNameC": "",
-    "GSalePrice": 2600.0,
-    "GUpdateTime": "2026-10-21T11:45:49",
+    "GSalePrice": 2800.0,
+    "GUpdateTime": "2026-12-20T20:20:49",
     "Foto": ""
   },
   {
@@ -9179,16 +9187,16 @@
     "GBarcode": "9311028",
     "GNameX": "GASEOSA PEPSI 6X1.5L",
     "GNameC": "",
-    "GSalePrice": 14800.0,
-    "GUpdateTime": "2026-11-18T10:08:36",
+    "GSalePrice": 15000.0,
+    "GUpdateTime": "2026-12-20T20:28:25",
     "Foto": ""
   },
   {
     "GBarcode": "7791813888406",
     "GNameX": "GASEOSA PEPSI 6X500ML",
     "GNameC": "",
-    "GSalePrice": 7200.0,
-    "GUpdateTime": "2026-11-18T10:10:04",
+    "GSalePrice": 7500.0,
+    "GUpdateTime": "2026-12-20T20:16:23",
     "Foto": ""
   },
   {
@@ -10317,6 +10325,14 @@
     "GNameC": "",
     "GSalePrice": 15600.0,
     "GUpdateTime": "2026-12-01T09:14:38",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7792180004567",
+    "GNameX": "HARINA PUREZA PARA PIZZA 1KG",
+    "GNameC": "",
+    "GSalePrice": 1750.0,
+    "GUpdateTime": "2026-12-21T09:06:39",
     "Foto": ""
   },
   {
@@ -17672,14 +17688,6 @@
     "Foto": ""
   },
   {
-    "GBarcode": "9311076",
-    "GNameX": "PROMO SPEED XL 11+1 ZERO 12X473ML",
-    "GNameC": "",
-    "GSalePrice": 22000.0,
-    "GUpdateTime": "2026-09-19T12:10:46",
-    "Foto": ""
-  },
-  {
     "GBarcode": "7790770602285",
     "GNameX": "PROT.CALIPSO NORMAL C/DESOD.20UN",
     "GNameC": "",
@@ -18459,8 +18467,8 @@
     "GBarcode": "7791813111214",
     "GNameX": "ROCKSTAR ENERGIA 6X500ML",
     "GNameC": "",
-    "GSalePrice": 7400.0,
-    "GUpdateTime": "2026-12-12T13:38:38",
+    "GSalePrice": 7700.0,
+    "GUpdateTime": "2026-12-20T20:18:04",
     "Foto": ""
   },
   {
@@ -19211,8 +19219,8 @@
     "GBarcode": "7791293046952",
     "GNameX": "SH.DOVE RITUAL DE REPARACION DP 180ML",
     "GNameC": "",
-    "GSalePrice": 2450.0,
-    "GUpdateTime": "2026-04-21T17:46:26",
+    "GSalePrice": 2700.0,
+    "GUpdateTime": "2026-12-20T21:39:04",
     "Foto": ""
   },
   {
@@ -19723,56 +19731,16 @@
     "GBarcode": "7798119220015",
     "GNameX": "SPEED 250ML",
     "GNameC": "",
-    "GSalePrice": 1300.0,
-    "GUpdateTime": "2026-10-20T08:14:19",
-    "Foto": ""
-  },
-  {
-    "GBarcode": "7798119220299",
-    "GNameX": "SPEED 269ML",
-    "GNameC": "",
-    "GSalePrice": 1300.0,
-    "GUpdateTime": "2026-05-17T10:06:01",
+    "GSalePrice": 1500.0,
+    "GUpdateTime": "2026-12-21T11:17:56",
     "Foto": ""
   },
   {
     "GBarcode": "7798119220183",
     "GNameX": "SPEED XL 473ML",
     "GNameC": "",
-    "GSalePrice": 2300.0,
-    "GUpdateTime": "2026-10-21T14:19:46",
-    "Foto": ""
-  },
-  {
-    "GBarcode": "7798119220374",
-    "GNameX": "SPEED ZERO 269ML",
-    "GNameC": "",
-    "GSalePrice": 1300.0,
-    "GUpdateTime": "2026-05-17T10:05:44",
-    "Foto": ""
-  },
-  {
-    "GBarcode": "9311079",
-    "GNameX": "SPEED ZERO 3X250ML",
-    "GNameC": "",
-    "GSalePrice": 3000.0,
-    "GUpdateTime": "2026-08-21T10:54:28",
-    "Foto": ""
-  },
-  {
-    "GBarcode": "9311080",
-    "GNameX": "SPEED ZERO 3X473ML",
-    "GNameC": "",
-    "GSalePrice": 5000.0,
-    "GUpdateTime": "2026-08-21T10:58:12",
-    "Foto": ""
-  },
-  {
-    "GBarcode": "7798119220381",
-    "GNameX": "SPEED ZERO 473ML",
-    "GNameC": "",
-    "GSalePrice": 2000.0,
-    "GUpdateTime": "2026-08-21T10:56:30",
+    "GSalePrice": 2500.0,
+    "GUpdateTime": "2026-12-21T11:18:47",
     "Foto": ""
   },
   {
