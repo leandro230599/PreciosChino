@@ -1604,7 +1604,7 @@
     "GNameX": "APERIT. GANCIA 950ML",
     "GNameC": "",
     "GSalePrice": 7600.0,
-    "GUpdateTime": "2026-12-10T14:46:40",
+    "GUpdateTime": "2026-12-22T10:48:49",
     "Foto": ""
   },
   {
@@ -3808,6 +3808,22 @@
     "Foto": ""
   },
   {
+    "GBarcode": "600609850329",
+    "GNameX": "CELULOSA ZEUS 1UN",
+    "GNameC": "",
+    "GSalePrice": 700.0,
+    "GUpdateTime": "2026-12-21T14:48:16",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "600609850336",
+    "GNameX": "CELULOSA ZEUS 25UN",
+    "GNameC": "",
+    "GSalePrice": 15000.0,
+    "GUpdateTime": "2026-12-21T14:48:07",
+    "Foto": ""
+  },
+  {
     "GBarcode": "9317001",
     "GNameX": "CELUSAL FINA 500GX30U",
     "GNameC": "",
@@ -5019,8 +5035,8 @@
     "GBarcode": "9311070",
     "GNameX": "CH SIDRA 1888 6X750ML",
     "GNameC": "ESPUMANTE",
-    "GSalePrice": 46000.0,
-    "GUpdateTime": "2026-10-26T10:17:06",
+    "GSalePrice": 48000.0,
+    "GUpdateTime": "2026-12-22T09:54:58",
     "Foto": ""
   },
   {
@@ -5675,8 +5691,8 @@
     "GBarcode": "7790895000232",
     "GNameX": "COCA COLA LATA 354ML",
     "GNameC": "",
-    "GSalePrice": 1800.0,
-    "GUpdateTime": "2026-12-08T17:37:43",
+    "GSalePrice": 2200.0,
+    "GUpdateTime": "2026-12-22T08:24:00",
     "Foto": ""
   },
   {
@@ -9027,8 +9043,8 @@
     "GBarcode": "9311016",
     "GNameX": "GASEOSA COCA ORIG. LATA 6X354ML",
     "GNameC": "GASEOSA",
-    "GSalePrice": 8200.0,
-    "GUpdateTime": "2026-12-08T17:13:17",
+    "GSalePrice": 12400.0,
+    "GUpdateTime": "2026-12-22T08:23:41",
     "Foto": ""
   },
   {
@@ -12468,7 +12484,7 @@
     "GNameX": "LICOR JAGERMEISTER 700ML",
     "GNameC": "",
     "GSalePrice": 25500.0,
-    "GUpdateTime": "2026-06-19T09:23:59",
+    "GUpdateTime": "2026-12-21T20:51:27",
     "Foto": ""
   },
   {
@@ -16539,8 +16555,8 @@
     "GBarcode": "7797123001627",
     "GNameX": "PAPAS PAY PEIPO 450G",
     "GNameC": "",
-    "GSalePrice": 7100.0,
-    "GUpdateTime": "2026-08-15T08:54:20",
+    "GSalePrice": 8600.0,
+    "GUpdateTime": "2026-12-21T20:01:46",
     "Foto": ""
   },
   {
@@ -19483,8 +19499,8 @@
     "GBarcode": "7790119002370",
     "GNameX": "SIDRA 1888 SAENZ BRIONES 750ML",
     "GNameC": "",
-    "GSalePrice": 8350.0,
-    "GUpdateTime": "2026-09-23T15:46:20",
+    "GSalePrice": 8700.0,
+    "GUpdateTime": "2026-12-21T15:29:52",
     "Foto": ""
   },
   {
