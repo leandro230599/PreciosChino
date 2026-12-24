@@ -1499,16 +1499,16 @@
     "GBarcode": "9314012",
     "GNameX": "ANANA FIZZ DEL VALLE 6X720CC",
     "GNameC": "ESPUMANTE",
-    "GSalePrice": 19000.0,
-    "GUpdateTime": "2026-12-10T12:57:34",
+    "GSalePrice": 20000.0,
+    "GUpdateTime": "2026-12-23T11:32:53",
     "Foto": ""
   },
   {
     "GBarcode": "7790154000027",
     "GNameX": "ANANA FIZZ DEL VALLE 720ML",
     "GNameC": "",
-    "GSalePrice": 3600.0,
-    "GUpdateTime": "2026-12-10T12:32:25",
+    "GSalePrice": 3800.0,
+    "GUpdateTime": "2026-12-23T11:33:28",
     "Foto": ""
   },
   {
@@ -3008,11 +3008,91 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7792360097136",
+    "GNameX": "BONAFIDE ALMENDRA 80G",
+    "GNameC": "",
+    "GSalePrice": 2600.0,
+    "GUpdateTime": "2026-12-23T12:29:37",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7792360097853",
+    "GNameX": "BONAFIDE BUDIN CON CHIP 180G",
+    "GNameC": "",
+    "GSalePrice": 2000.0,
+    "GUpdateTime": "2026-12-23T12:59:36",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7792360097877",
+    "GNameX": "BONAFIDE BUDIN CON FRUTAS 180G",
+    "GNameC": "",
+    "GSalePrice": 2000.0,
+    "GUpdateTime": "2026-12-23T12:58:54",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7792360097884",
+    "GNameX": "BONAFIDE BUDIN LIMON 180G",
+    "GNameC": "",
+    "GSalePrice": 2000.0,
+    "GUpdateTime": "2026-12-23T13:00:26",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7792360097846",
+    "GNameX": "BONAFIDE BUDIN VAIVILLA 180G",
+    "GNameC": "",
+    "GSalePrice": 2000.0,
+    "GUpdateTime": "2026-12-23T12:58:08",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7792360097860",
+    "GNameX": "BONAFIDE BURIN MARMOLADO 180G",
+    "GNameC": "",
+    "GSalePrice": 2000.0,
+    "GUpdateTime": "2026-12-23T12:58:15",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7792360092308",
     "GNameX": "BONAFIDE GARRAPINADAS 80G",
     "GNameC": "",
     "GSalePrice": 850.0,
     "GUpdateTime": "2026-12-19T12:37:24",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7792360092285",
+    "GNameX": "BONAFIDE TURRON CROCANTE DE MANI 80G",
+    "GNameC": "",
+    "GSalePrice": 1400.0,
+    "GUpdateTime": "2026-12-23T12:26:57",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7792360090861",
+    "GNameX": "BONAFIDE TURRON CROCANTE DE MANI 90G",
+    "GNameC": "",
+    "GSalePrice": 1350.0,
+    "GUpdateTime": "2026-12-23T12:07:36",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7792360071693",
+    "GNameX": "BONAFIDE TURRON MANI CON CHOCOLATE 100G",
+    "GNameC": "",
+    "GSalePrice": 2100.0,
+    "GUpdateTime": "2026-12-23T12:08:40",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7792360091615",
+    "GNameX": "BONAFIDE TURRON MANI CON FRUTAS 100G",
+    "GNameC": "",
+    "GSalePrice": 1100.0,
+    "GUpdateTime": "2026-12-23T12:12:56",
     "Foto": ""
   },
   {
@@ -3091,8 +3171,8 @@
     "GBarcode": "7792798007493",
     "GNameX": "BRAHMA CHOPP 1L",
     "GNameC": "",
-    "GSalePrice": 3200.0,
-    "GUpdateTime": "2026-09-07T08:09:43",
+    "GSalePrice": 3300.0,
+    "GUpdateTime": "2026-12-23T08:25:38",
     "Foto": ""
   },
   {
@@ -4420,7 +4500,7 @@
     "GNameX": "CERVEZA IMPERIAL GOLDEN 1L",
     "GNameC": "",
     "GSalePrice": 3900.0,
-    "GUpdateTime": "2026-09-01T12:16:33",
+    "GUpdateTime": "2026-12-23T08:28:31",
     "Foto": ""
   },
   {
@@ -6259,8 +6339,8 @@
     "GBarcode": "7791293041087",
     "GNameX": "DES.AXE MARINE 150ML",
     "GNameC": "",
-    "GSalePrice": 3300.0,
-    "GUpdateTime": "2026-04-17T12:12:16",
+    "GSalePrice": 3000.0,
+    "GUpdateTime": "2026-12-23T11:41:58",
     "Foto": ""
   },
   {
@@ -6676,7 +6756,15 @@
     "GNameX": "DR LEMON GREEN APPLE 12X1L",
     "GNameC": "",
     "GSalePrice": 25000.0,
-    "GUpdateTime": "2026-12-11T11:43:00",
+    "GUpdateTime": "2026-12-23T08:30:17",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790950807257",
+    "GNameX": "DR LEMON GREEN APPLE 1L",
+    "GNameC": "",
+    "GSalePrice": 2500.0,
+    "GUpdateTime": "2026-12-23T08:29:54",
     "Foto": ""
   },
   {
@@ -7032,11 +7120,19 @@
     "Foto": ""
   },
   {
+    "GBarcode": "0125",
+    "GNameX": "ELEGANTE ROLLO COCINA 12X200P",
+    "GNameC": "",
+    "GSalePrice": 23000.0,
+    "GUpdateTime": "2026-12-23T09:47:58",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7793344904013",
     "GNameX": "ELEGANTE ROLLO COCINA 3X50PANOS",
     "GNameC": "",
-    "GSalePrice": 1700.0,
-    "GUpdateTime": "2026-10-21T12:12:47",
+    "GSalePrice": 1800.0,
+    "GUpdateTime": "2026-12-23T09:44:59",
     "Foto": ""
   },
   {
@@ -9588,7 +9684,7 @@
     "GNameX": "GILLETTE PRESTOBARBA 3 GRIS 1U",
     "GNameC": "",
     "GSalePrice": 2000.0,
-    "GUpdateTime": "2026-10-29T22:37:29",
+    "GUpdateTime": "2026-12-23T09:49:04",
     "Foto": ""
   },
   {
@@ -10373,6 +10469,14 @@
     "GNameC": "",
     "GSalePrice": 2650.0,
     "GUpdateTime": "2026-01-05T10:25:46",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7794000006164",
+    "GNameX": "HELLMAN KETCHUP 500G",
+    "GNameC": "",
+    "GSalePrice": 4750.0,
+    "GUpdateTime": "2026-12-22T14:30:10",
     "Foto": ""
   },
   {
@@ -11859,8 +11963,8 @@
     "GBarcode": "7794000006188",
     "GNameX": "KETCHUP HELLMAN'S 250G",
     "GNameC": "",
-    "GSalePrice": 2200.0,
-    "GUpdateTime": "2026-08-15T10:03:36",
+    "GSalePrice": 2500.0,
+    "GUpdateTime": "2026-12-22T14:31:50",
     "Foto": ""
   },
   {
@@ -14011,8 +14115,8 @@
     "GBarcode": "7790310986615",
     "GNameX": "MAICITO PEHUAMAR 265G",
     "GNameC": "",
-    "GSalePrice": 5000.0,
-    "GUpdateTime": "2026-10-21T12:14:20",
+    "GSalePrice": 5300.0,
+    "GUpdateTime": "2026-12-22T14:38:02",
     "Foto": ""
   },
   {
@@ -14635,8 +14739,8 @@
     "GBarcode": "7794000006065",
     "GNameX": "MAYONESA HELLMANN'S 237G",
     "GNameC": "",
-    "GSalePrice": 1500.0,
-    "GUpdateTime": "2026-12-19T11:02:00",
+    "GSalePrice": 1550.0,
+    "GUpdateTime": "2026-12-22T14:58:52",
     "Foto": ""
   },
   {
@@ -14708,7 +14812,15 @@
     "GNameX": "MAYONESA NATURA 237G",
     "GNameC": "",
     "GSalePrice": 1600.0,
-    "GUpdateTime": "2026-10-15T11:17:43",
+    "GUpdateTime": "2026-12-22T14:23:48",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7791866001364",
+    "GNameX": "MAYONESA NATURA D/P 500CM",
+    "GNameC": "",
+    "GSalePrice": 3500.0,
+    "GUpdateTime": "2026-12-22T14:42:37",
     "Foto": ""
   },
   {
@@ -15524,7 +15636,7 @@
     "GNameX": "NATURA MAYONESA 250ML",
     "GNameC": "",
     "GSalePrice": 1600.0,
-    "GUpdateTime": "2026-09-11T14:31:14",
+    "GUpdateTime": "2026-12-22T14:24:37",
     "Foto": ""
   },
   {
@@ -16483,16 +16595,16 @@
     "GBarcode": "9317054",
     "GNameX": "PAN RALLADO MAMA COCINA 12X500G",
     "GNameC": "",
-    "GSalePrice": 12500.0,
-    "GUpdateTime": "2026-11-13T21:47:58",
+    "GSalePrice": 13800.0,
+    "GUpdateTime": "2026-12-23T11:05:28",
     "Foto": ""
   },
   {
     "GBarcode": "7792180004741",
     "GNameX": "PAN RALLADO MAMA COCINA 500G",
     "GNameC": "",
-    "GSalePrice": 1100.0,
-    "GUpdateTime": "2026-11-13T21:47:26",
+    "GSalePrice": 1250.0,
+    "GUpdateTime": "2026-12-23T11:05:37",
     "Foto": ""
   },
   {
@@ -16539,16 +16651,16 @@
     "GBarcode": "7790310988459",
     "GNameX": "PAPAS FRITAS PEHUAMAR ACANALADAS 450G",
     "GNameC": "",
-    "GSalePrice": 7600.0,
-    "GUpdateTime": "2026-10-21T12:13:41",
+    "GSalePrice": 7950.0,
+    "GUpdateTime": "2026-12-22T14:43:35",
     "Foto": ""
   },
   {
     "GBarcode": "7790310988442",
     "GNameX": "PAPAS FRITAS PEHUAMAR CLASICO 420G",
     "GNameC": "",
-    "GSalePrice": 7600.0,
-    "GUpdateTime": "2026-10-21T12:13:24",
+    "GSalePrice": 7950.0,
+    "GUpdateTime": "2026-12-22T14:35:41",
     "Foto": ""
   },
   {
@@ -16587,16 +16699,16 @@
     "GBarcode": "7793344904143",
     "GNameX": "PAPEL HIG.ELEGANTE 4X30MT",
     "GNameC": "",
-    "GSalePrice": 1450.0,
-    "GUpdateTime": "2026-06-24T10:15:00",
+    "GSalePrice": 1600.0,
+    "GUpdateTime": "2026-12-23T09:43:19",
     "Foto": ""
   },
   {
     "GBarcode": "1106",
     "GNameX": "PAPEL HIG.ELEGANTE SIMPLE HOJA 12X4X30MT",
     "GNameC": "",
-    "GSalePrice": 16700.0,
-    "GUpdateTime": "2026-11-07T12:48:50",
+    "GSalePrice": 17500.0,
+    "GUpdateTime": "2026-12-23T09:42:56",
     "Foto": ""
   },
   {
@@ -18499,8 +18611,16 @@
     "GBarcode": "0124",
     "GNameX": "ROLLO COCINA ELEGANTE 8X3X50P",
     "GNameC": "",
-    "GSalePrice": 12200.0,
-    "GUpdateTime": "2026-11-07T14:38:18",
+    "GSalePrice": 13000.0,
+    "GUpdateTime": "2026-12-23T09:44:40",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7793344009206",
+    "GNameX": "ROLLO COCINA ELEGANTE DOBLE HOJA 200PANOS",
+    "GNameC": "",
+    "GSalePrice": 2150.0,
+    "GUpdateTime": "2026-12-23T09:46:42",
     "Foto": ""
   },
   {
@@ -18523,8 +18643,8 @@
     "GBarcode": "7790250057055",
     "GNameX": "ROLLO SUSSEX CLASICO 3X50P.",
     "GNameC": "",
-    "GSalePrice": 1800.0,
-    "GUpdateTime": "2026-09-02T15:26:14",
+    "GSalePrice": 1950.0,
+    "GUpdateTime": "2026-12-23T11:28:13",
     "Foto": ""
   },
   {
@@ -22624,11 +22744,27 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7792360098003",
+    "GNameX": "VIZZIO ALMENDRAS 80G",
+    "GNameC": "",
+    "GSalePrice": 3400.0,
+    "GUpdateTime": "2026-12-23T12:33:26",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7792360098317",
+    "GNameX": "VIZZIO CEREAL 80G",
+    "GNameC": "",
+    "GSalePrice": 1300.0,
+    "GUpdateTime": "2026-12-23T12:35:06",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7792360098324",
     "GNameX": "VIZZIO MANI CROCANTE 80G",
     "GNameC": "",
     "GSalePrice": 2900.0,
-    "GUpdateTime": "2026-12-15T20:50:41",
+    "GUpdateTime": "2026-12-23T12:30:30",
     "Foto": ""
   },
   {
