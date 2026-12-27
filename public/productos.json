@@ -3040,19 +3040,19 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7792360097860",
+    "GNameX": "BONAFIDE BUDIN MARMOLADO 180G",
+    "GNameC": "",
+    "GSalePrice": 2000.0,
+    "GUpdateTime": "2026-12-24T08:26:45",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7792360097846",
     "GNameX": "BONAFIDE BUDIN VAIVILLA 180G",
     "GNameC": "",
     "GSalePrice": 2000.0,
     "GUpdateTime": "2026-12-23T12:58:08",
-    "Foto": ""
-  },
-  {
-    "GBarcode": "7792360097860",
-    "GNameX": "BONAFIDE BURIN MARMOLADO 180G",
-    "GNameC": "",
-    "GSalePrice": 2000.0,
-    "GUpdateTime": "2026-12-23T12:58:15",
     "Foto": ""
   },
   {
@@ -4331,8 +4331,8 @@
     "GBarcode": "9312014",
     "GNameX": "CERVEZA CORONA 24X330ML",
     "GNameC": "CERVEZA",
-    "GSalePrice": 63000.0,
-    "GUpdateTime": "2026-11-26T11:58:39",
+    "GSalePrice": 72000.0,
+    "GUpdateTime": "2026-12-24T07:10:15",
     "Foto": ""
   },
   {
@@ -6115,16 +6115,16 @@
     "GBarcode": "7792798003709",
     "GNameX": "CORONA 330ML",
     "GNameC": "",
-    "GSalePrice": 3000.0,
-    "GUpdateTime": "2026-09-11T12:49:12",
+    "GSalePrice": 3200.0,
+    "GUpdateTime": "2026-12-24T07:11:02",
     "Foto": ""
   },
   {
     "GBarcode": "7792798003723",
     "GNameX": "CORONA 6X330ML",
     "GNameC": "",
-    "GSalePrice": 16200.0,
-    "GUpdateTime": "2026-09-11T12:54:57",
+    "GSalePrice": 18700.0,
+    "GUpdateTime": "2026-12-24T07:10:47",
     "Foto": ""
   },
   {
@@ -7501,6 +7501,14 @@
     "GNameC": "",
     "GSalePrice": 9800.0,
     "GUpdateTime": "2026-09-29T10:36:20",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7798061890120",
+    "GNameX": "ESPONJA BANO RECTA GRANDE BOOB 1U",
+    "GNameC": "",
+    "GSalePrice": 600.0,
+    "GUpdateTime": "2026-12-24T09:14:51",
     "Foto": ""
   },
   {
@@ -14372,7 +14380,15 @@
     "GNameX": "MANTECOL 40X111G",
     "GNameC": "",
     "GSalePrice": 86500.0,
-    "GUpdateTime": "2026-11-05T11:45:29",
+    "GUpdateTime": "2026-12-24T10:24:27",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "9317124",
+    "GNameX": "MANTECOL 5X111G",
+    "GNameC": "",
+    "GSalePrice": 11500.0,
+    "GUpdateTime": "2026-12-24T08:25:36",
     "Foto": ""
   },
   {
@@ -18288,19 +18304,19 @@
     "Foto": ""
   },
   {
-    "GBarcode": "7791293045566",
-    "GNameX": "REXONA AER.WOMEN NUTRITIVE 150ML",
-    "GNameC": "",
-    "GSalePrice": 3500.0,
-    "GUpdateTime": "2026-01-17T13:24:14",
-    "Foto": ""
-  },
-  {
     "GBarcode": "7791293041735",
     "GNameX": "REXONA AER.WOMEN NUTRITIVE 150ML",
     "GNameC": "",
     "GSalePrice": 3500.0,
     "GUpdateTime": "2026-01-17T13:24:06",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7791293045566",
+    "GNameX": "REXONA AER.WOMEN NUTRITIVE 150ML",
+    "GNameC": "",
+    "GSalePrice": 3500.0,
+    "GUpdateTime": "2026-01-17T13:24:14",
     "Foto": ""
   },
   {
@@ -19635,8 +19651,8 @@
     "GBarcode": "9314010",
     "GNameX": "SIDRA DEL VALLE 6X720CC",
     "GNameC": "ESPUMANTE",
-    "GSalePrice": 15000.0,
-    "GUpdateTime": "2026-12-11T12:37:13",
+    "GSalePrice": 15500.0,
+    "GUpdateTime": "2026-12-24T12:57:28",
     "Foto": ""
   },
   {
