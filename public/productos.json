@@ -459,8 +459,8 @@
     "GBarcode": "9311038",
     "GNameX": "AGUA SABORIZADO FRESH SABOR 6X1.5L",
     "GNameC": "SABORIZADO",
-    "GSalePrice": 7200.0,
-    "GUpdateTime": "2026-11-26T08:41:08",
+    "GSalePrice": 7400.0,
+    "GUpdateTime": "2026-12-28T17:27:42",
     "Foto": ""
   },
   {
@@ -2413,14 +2413,6 @@
     "GNameC": "",
     "GSalePrice": 1400.0,
     "GUpdateTime": "2026-11-24T08:18:25",
-    "Foto": ""
-  },
-  {
-    "GBarcode": "27790036972606",
-    "GNameX": "BAGGIO LECHE CHOCOLATADA 18X200ML",
-    "GNameC": "",
-    "GSalePrice": 3000.0,
-    "GUpdateTime": "2026-07-16T13:19:57",
     "Foto": ""
   },
   {
@@ -7337,10 +7329,10 @@
   },
   {
     "GBarcode": "062",
-    "GNameX": "ENERG. MONSTER NEGRO 6X473ML",
+    "GNameX": "ENERG. MONSTER MANGO 6X473ML",
     "GNameC": "ENERGIZANTE",
-    "GSalePrice": 14500.0,
-    "GUpdateTime": "2026-12-01T16:18:40",
+    "GSalePrice": 14800.0,
+    "GUpdateTime": "2026-12-28T17:25:34",
     "Foto": ""
   },
   {
@@ -9408,6 +9400,14 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7792170110575",
+    "GNameX": "GATORADE MANZANA 1.25L",
+    "GNameC": "",
+    "GSalePrice": 2200.0,
+    "GUpdateTime": "2026-12-29T12:58:06",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7792170042005",
     "GNameX": "GATORADE MANZANA 500ML",
     "GNameC": "",
@@ -11304,14 +11304,6 @@
     "Foto": ""
   },
   {
-    "GBarcode": "9314051",
-    "GNameX": "JUGO BAGGIO 8X1.5L",
-    "GNameC": "",
-    "GSalePrice": 15900.0,
-    "GUpdateTime": "2026-10-03T09:05:51",
-    "Foto": ""
-  },
-  {
     "GBarcode": "7790036000619",
     "GNameX": "JUGO BAGGIO MULTI.FRUTA 200ML",
     "GNameC": "",
@@ -11360,6 +11352,14 @@
     "Foto": ""
   },
   {
+    "GBarcode": "9314051",
+    "GNameX": "JUGO BAGGIO NARANJA/MULTIFRUTA 8X1.5L",
+    "GNameC": "",
+    "GSalePrice": 15900.0,
+    "GUpdateTime": "2026-12-28T17:22:31",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7790036000336",
     "GNameX": "JUGO BAGGIO PRONTO MANZANA 1L",
     "GNameC": "",
@@ -11371,8 +11371,8 @@
     "GBarcode": "9311039",
     "GNameX": "JUGO BAGGIO PRONTO TETRA SABORES 18X200ML",
     "GNameC": "JUGO",
-    "GSalePrice": 8500.0,
-    "GUpdateTime": "2026-11-24T08:14:17",
+    "GSalePrice": 8600.0,
+    "GUpdateTime": "2026-12-28T17:23:14",
     "Foto": ""
   },
   {
@@ -15643,8 +15643,8 @@
     "GBarcode": "7790121001071",
     "GNameX": "NEW STYLE RON DORADO 1L",
     "GNameC": "",
-    "GSalePrice": 3400.0,
-    "GUpdateTime": "2026-09-23T09:20:25",
+    "GSalePrice": 3700.0,
+    "GUpdateTime": "2026-12-28T15:38:08",
     "Foto": ""
   },
   {
@@ -18555,8 +18555,8 @@
     "GBarcode": "37790121001072",
     "GNameX": "RON DORADO NEW STYLE 6X1L",
     "GNameC": "",
-    "GSalePrice": 18900.0,
-    "GUpdateTime": "2026-09-23T09:19:26",
+    "GSalePrice": 20800.0,
+    "GUpdateTime": "2026-12-28T15:37:52",
     "Foto": ""
   },
   {
