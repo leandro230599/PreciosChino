@@ -4403,8 +4403,8 @@
     "GBarcode": "9312009",
     "GNameX": "CERVEZA HEINEKEN 12X1L RET.",
     "GNameC": "CERVEZA",
-    "GSalePrice": 53000.0,
-    "GUpdateTime": "2026-12-14T09:34:13",
+    "GSalePrice": 54000.0,
+    "GUpdateTime": "2026-12-29T15:28:38",
     "Foto": ""
   },
   {
@@ -6603,8 +6603,8 @@
     "GBarcode": "7791250002892",
     "GNameX": "DOLORES DULCE 750ML",
     "GNameC": "",
-    "GSalePrice": 7100.0,
-    "GUpdateTime": "2026-06-02T12:35:25",
+    "GSalePrice": 7200.0,
+    "GUpdateTime": "2026-12-29T13:15:46",
     "Foto": ""
   },
   {
@@ -7915,8 +7915,8 @@
     "GBarcode": "7790290101473",
     "GNameX": "FERNET BRANCA MENTA 750ML",
     "GNameC": "",
-    "GSalePrice": 9200.0,
-    "GUpdateTime": "2026-05-30T11:05:29",
+    "GSalePrice": 14500.0,
+    "GUpdateTime": "2026-12-30T11:26:36",
     "Foto": ""
   },
   {
@@ -19944,6 +19944,14 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7500810047101",
+    "GNameX": "TAKIS BUCKIN RANCH 49G",
+    "GNameC": "",
+    "GSalePrice": 1800.0,
+    "GUpdateTime": "2026-12-29T14:03:34",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7500810041734",
     "GNameX": "TAKIS INTENSE NACHO 85G",
     "GNameC": "",
@@ -19952,11 +19960,19 @@
     "Foto": ""
   },
   {
+    "GBarcode": "7500810034354",
+    "GNameX": "TAKIS ORIGINAL 140G",
+    "GNameC": "",
+    "GSalePrice": 4200.0,
+    "GUpdateTime": "2026-12-29T14:04:11",
+    "Foto": ""
+  },
+  {
     "GBarcode": "7500810034477",
     "GNameX": "TAKIS ORIGINAL 85G",
     "GNameC": "",
-    "GSalePrice": 2500.0,
-    "GUpdateTime": "2026-10-14T08:11:48",
+    "GSalePrice": 2600.0,
+    "GUpdateTime": "2026-12-29T14:02:45",
     "Foto": ""
   },
   {
