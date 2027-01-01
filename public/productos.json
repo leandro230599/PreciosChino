@@ -363,8 +363,8 @@
     "GBarcode": "9311001",
     "GNameX": "AGUA ARTICA 6L",
     "GNameC": "AGUAS",
-    "GSalePrice": 1300.0,
-    "GUpdateTime": "2026-10-14T08:17:38",
+    "GSalePrice": 1350.0,
+    "GUpdateTime": "2026-12-31T11:06:09",
     "Foto": ""
   },
   {
@@ -18453,6 +18453,14 @@
     "GNameC": "",
     "GSalePrice": 15000.0,
     "GUpdateTime": "2026-05-25T09:42:55",
+    "Foto": ""
+  },
+  {
+    "GBarcode": "7790250056881",
+    "GNameX": "ROLLO COCINA SUSEX CLASICO 3X50PANOS",
+    "GNameC": "",
+    "GSalePrice": 1950.0,
+    "GUpdateTime": "2026-12-31T10:42:58",
     "Foto": ""
   },
   {
